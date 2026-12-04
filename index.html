@@ -1,0 +1,1480 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gallbladder &amp; Pancreas — NURS2325 Exam Pack</title>
+<meta name="description" content="NURS2325 Lecture 8 study pack: cholecystitis, gallstones, cholecystectomy nursing care and acute pancreatitis. Bilingual notes, 50-question mixed quiz, flashcards.">
+<meta name="theme-color" content="#0b3b33">
+<style>
+:root{
+  --ink:#132622; --muted:#5c6f68; --paper:#f5efe3; --card:#fffdf7;
+  --teal:#0f6b5c; --teal-d:#0b3b33; --teal-l:#e3f0ea;
+  --amber:#b8791f; --amber-l:#fbefd9; --red:#a93a2c; --red-l:#fbe7e2;
+  --line:#e4d9c6; --line-2:#d6c9b2; --shadow:0 10px 30px rgba(19,38,34,.08);
+  --radius:18px;
+  --serif:"Iowan Old Style","Palatino Linotype","Songti SC","Noto Serif TC",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Noto Sans TC",Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans);
+  font-size:16.5px; line-height:1.62; -webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(rgba(19,38,34,.045) 1px, transparent 1px);
+  background-size:22px 22px;
+}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+a{color:var(--teal)}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.2;letter-spacing:-.01em}
+p{margin:.55em 0}
+strong{font-weight:650}
+small{font-size:.85em}
+
+/* ---------- HERO ---------- */
+.hero{
+  background:
+    radial-gradient(900px 380px at 85% -10%, rgba(255,255,255,.10), transparent 60%),
+    radial-gradient(600px 300px at 0% 110%, rgba(184,121,31,.25), transparent 60%),
+    linear-gradient(160deg,#0b3b33 0%,#0f5147 55%,#0d5f52 100%);
+  color:#f3ede0; padding:46px 0 40px; position:relative; overflow:hidden;
+}
+.hero::after{
+  content:""; position:absolute; inset:0; pointer-events:none; opacity:.5;
+  background-image:radial-gradient(rgba(255,255,255,.12) 1px, transparent 1px);
+  background-size:26px 26px; mask-image:linear-gradient(180deg,#000,transparent 75%);
+}
+.hero .wrap{position:relative; z-index:1}
+.eyebrow{
+  display:inline-flex; align-items:center; gap:8px; font-size:.74rem; letter-spacing:.14em;
+  text-transform:uppercase; font-weight:700; color:#cfe6dc; margin-bottom:14px;
+}
+.eyebrow::before{content:""; width:26px; height:2px; background:#d9a34a; display:inline-block}
+.hero h1{font-size:clamp(2rem,5.4vw,3.3rem); margin:0 0 8px; color:#fffdf6; font-weight:600}
+.hero h1 em{font-style:italic; color:#f0c987}
+.hero .sub{max-width:640px; color:#d6e5dd; font-size:1.02rem; margin:0 0 18px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 22px}
+.chip{
+  font-size:.78rem; padding:6px 11px; border-radius:999px; border:1px solid rgba(255,255,255,.22);
+  background:rgba(255,255,255,.07); color:#eaf3ee; backdrop-filter:blur(4px);
+}
+.cta{display:flex; flex-wrap:wrap; gap:10px}
+.btn{
+  -webkit-appearance:none; appearance:none; border:0; cursor:pointer; font-family:var(--sans);
+  font-size:.95rem; font-weight:650; padding:12px 20px; border-radius:12px; transition:.18s;
+  display:inline-flex; align-items:center; gap:8px; line-height:1;
+}
+.btn-primary{background:#f0c987; color:#3a2a0c; box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.btn-primary:hover{background:#f6d9a5; transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.08); color:#f1f6f2; border:1px solid rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero .note-line{font-size:.8rem; color:#a9c6ba; margin-top:18px}
+
+/* ---------- NAV ---------- */
+.tabs{
+  position:sticky; top:0; z-index:40; background:rgba(245,239,227,.92);
+  backdrop-filter:blur(10px); border-bottom:1px solid var(--line);
+}
+.tabs .inner{max-width:1000px; margin:0 auto; padding:10px 20px; display:flex; gap:6px; overflow-x:auto}
+.tabbtn{
+  border:1px solid transparent; background:transparent; color:var(--muted); cursor:pointer;
+  font-family:var(--sans); font-size:.9rem; font-weight:600; padding:9px 14px; border-radius:10px;
+  white-space:nowrap; display:flex; align-items:center; gap:7px;
+}
+.tabbtn:hover{color:var(--ink); background:#eee6d4}
+.tabbtn[aria-selected="true"]{background:var(--teal-d); color:#fff; box-shadow:0 4px 12px rgba(11,59,51,.2)}
+
+/* ---------- PANELS ---------- */
+.panel{display:none; padding:34px 0 70px}
+.panel.active{display:block; animation:fade .35s ease}
+@keyframes fade{from{opacity:0; transform:translateY(6px)}to{opacity:1; transform:none}}
+
+.intro{
+  background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:22px 24px; box-shadow:var(--shadow); margin-bottom:30px;
+}
+.intro h2{margin:0 0 6px; font-size:1.25rem}
+.intro ol{margin:10px 0 0; padding-left:1.2em; color:#33473f}
+.intro li{margin:.25em 0}
+
+/* ---------- NOTES ---------- */
+.subnav{display:flex; gap:8px; flex-wrap:wrap; margin:0 0 26px}
+.subnav a{
+  font-size:.8rem; text-decoration:none; color:#3f554c; background:#efe7d7; border:1px solid var(--line-2);
+  padding:6px 11px; border-radius:999px;
+}
+.subnav a:hover{background:var(--teal-d); color:#fff; border-color:var(--teal-d)}
+
+.note{
+  background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:26px 26px 24px; margin:0 0 22px; box-shadow:var(--shadow); scroll-margin-top:80px;
+}
+.note h2{display:flex; gap:12px; align-items:baseline; margin:0 0 4px; font-size:1.5rem}
+.note h2 .n{
+  flex:0 0 auto; font-family:var(--mono); font-size:.72rem; font-weight:700; color:#fff;
+  background:var(--teal); border-radius:6px; padding:4px 7px; letter-spacing:.04em; transform:translateY(-3px);
+}
+.note .lede{color:var(--muted); margin:0 0 14px; font-size:.95rem}
+.note h3{font-size:1.08rem; margin:1.35em 0 .35em; color:var(--teal-d)}
+.note h4{font-size:.98rem; margin:1.1em 0 .3em; color:#2c463d}
+.note ul,.note ol{margin:.4em 0 .7em; padding-left:1.25em}
+.note li{margin:.28em 0}
+.note li::marker{color:var(--teal)}
+.note p{margin:.55em 0}
+.tag{font-size:.72rem; background:var(--teal-l); color:var(--teal-d); padding:2px 8px; border-radius:6px; font-weight:700; letter-spacing:.02em}
+.zh{color:#6b5b3e; font-size:.92em}
+
+/* callouts */
+.callout{border-radius:12px; padding:14px 16px 14px 18px; margin:16px 0; border-left:4px solid; font-size:.94rem}
+.callout .lbl{display:block; font-weight:800; font-size:.72rem; letter-spacing:.1em; text-transform:uppercase; margin-bottom:3px}
+.callout.pearl{background:var(--teal-l); border-color:var(--teal)}
+.callout.pearl .lbl{color:var(--teal)}
+.callout.trap{background:var(--red-l); border-color:var(--red)}
+.callout.trap .lbl{color:var(--red)}
+.callout.why{background:var(--amber-l); border-color:var(--amber)}
+.callout.why .lbl{color:var(--amber)}
+.callout p:first-of-type{margin-top:0}
+.callout p:last-child{margin-bottom:0}
+
+/* tables */
+.tw{overflow-x:auto; margin:14px 0 6px; border:1px solid var(--line); border-radius:12px}
+table{border-collapse:collapse; width:100%; font-size:.88rem; min-width:520px; background:#fff}
+th,td{padding:9px 12px; text-align:left; vertical-align:top; border-bottom:1px solid #efe6d5}
+th{background:#f2ead9; font-size:.76rem; letter-spacing:.05em; text-transform:uppercase; color:#4a5f55}
+tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:#fdf9ef}
+
+/* grids */
+.grid2{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:14px 0}
+.grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:14px 0}
+.mini{border:1px solid var(--line); border-radius:12px; padding:13px 15px; background:#fffdf8}
+.mini h4{margin:0 0 3px; font-size:.92rem; color:var(--teal-d)}
+.mini p{margin:0; font-size:.86rem; color:#435a50}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+
+/* numbers */
+.numbers{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-top:14px}
+.num{background:linear-gradient(180deg,#0f5147,#0b3b33); color:#f4efe2; border-radius:14px; padding:15px 16px}
+.num b{display:block; font-family:var(--serif); font-size:1.55rem; color:#f5d9a4; line-height:1.1}
+.num span{font-size:.8rem; color:#c9dad2; display:block; margin-top:4px}
+
+/* ---------- CHEAT SHEET ---------- */
+.cheat-head{display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap; margin-bottom:18px}
+.cheat-head h2{margin:0; font-size:1.6rem}
+.cheat-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+@media(max-width:820px){.cheat-grid{grid-template-columns:1fr}}
+.cheat-card{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 20px; box-shadow:var(--shadow)}
+.cheat-card h3{margin:0 0 8px; font-size:1rem; color:var(--teal-d); display:flex; gap:8px; align-items:center}
+.cheat-card ul{margin:0; padding-left:1.1em; font-size:.88rem}
+.cheat-card li{margin:.3em 0}
+.cheat-card.wide{grid-column:1/-1}
+
+/* ---------- QUIZ ---------- */
+.quiz-shell{max-width:780px; margin:0 auto}
+.quiz-home h2{font-size:1.7rem; margin:0 0 4px}
+.quiz-home .lede{color:var(--muted); margin:0 0 20px}
+.modes{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+@media(max-width:640px){.modes{grid-template-columns:1fr}}
+.mode{
+  text-align:left; background:var(--card); border:1px solid var(--line); border-radius:14px;
+  padding:16px 18px; cursor:pointer; font-family:var(--sans); transition:.18s; color:var(--ink);
+}
+.mode:hover{border-color:var(--teal); transform:translateY(-2px); box-shadow:var(--shadow)}
+.mode b{display:block; font-size:1rem; color:var(--teal-d); font-family:var(--serif)}
+.mode span{display:block; font-size:.83rem; color:var(--muted); margin-top:3px; line-height:1.45}
+.mode:disabled{opacity:.45; cursor:not-allowed; transform:none}
+.statsbar{display:flex; gap:22px; flex-wrap:wrap; margin:22px 0 6px; padding:14px 16px; background:#efe7d7; border-radius:12px; font-size:.86rem}
+.statsbar b{font-family:var(--serif); font-size:1.15rem; color:var(--teal-d)}
+.quiz-reminders{margin-top:24px}
+.quiz-reminders h3{font-size:1rem}
+.quiz-reminders ul{font-size:.88rem; columns:2; column-gap:26px; padding-left:1.15em; color:#3d5349}
+@media(max-width:640px){.quiz-reminders ul{columns:1}}
+
+.qtop{display:flex; justify-content:space-between; align-items:center; font-size:.8rem; color:var(--muted); margin-bottom:8px; letter-spacing:.02em}
+.qtop .topic{background:var(--teal-l); color:var(--teal-d); padding:3px 9px; border-radius:999px; font-weight:700; font-size:.72rem}
+.bar{height:7px; background:#e7ddc9; border-radius:99px; overflow:hidden; margin-bottom:22px}
+.bar i{display:block; height:100%; width:0%; background:linear-gradient(90deg,#0f6b5c,#3f9b7f); transition:width .3s}
+.qcard{background:var(--card); border:1px solid var(--line); border-radius:18px; padding:24px; box-shadow:var(--shadow)}
+.qcard .qnum{font-family:var(--mono); font-size:.75rem; color:var(--muted); letter-spacing:.08em}
+.qcard h3{font-size:1.18rem; margin:6px 0 18px; line-height:1.45; font-family:var(--sans); font-weight:650}
+.opts{display:grid; gap:8px}
+.opt{
+  display:flex; gap:12px; align-items:flex-start; text-align:left; width:100%;
+  background:#fff; border:1.5px solid var(--line-2); border-radius:12px; padding:12px 14px;
+  font-family:var(--sans); font-size:.94rem; color:var(--ink); cursor:pointer; transition:.15s; line-height:1.45;
+}
+.opt:hover:not(:disabled){border-color:var(--teal); background:#f4faf6}
+.opt .k{
+  flex:0 0 24px; height:24px; border-radius:6px; background:#efe7d7; color:#4d6358;
+  display:grid; place-items:center; font-size:.76rem; font-weight:800; font-family:var(--mono); margin-top:1px;
+}
+.opt.correct{border-color:#2f8a63; background:#e8f6ee}
+.opt.correct .k{background:#2f8a63; color:#fff}
+.opt.wrong{border-color:var(--red); background:var(--red-l)}
+.opt.wrong .k{background:var(--red); color:#fff}
+.opt:disabled{cursor:default; opacity:.92}
+.fb{margin-top:16px; border-radius:12px; padding:14px 16px; font-size:.91rem; display:none}
+.fb.show{display:block; animation:fade .25s ease}
+.fb.ok{background:var(--teal-l); border-left:4px solid var(--teal)}
+.fb.no{background:var(--red-l); border-left:4px solid var(--red)}
+.fb .verdict{font-weight:800; font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; display:block; margin-bottom:3px}
+.fb.ok .verdict{color:var(--teal)}
+.fb.no .verdict{color:var(--red)}
+.qfoot{display:flex; justify-content:space-between; align-items:center; gap:12px; margin-top:18px}
+.kbdhint{font-size:.76rem; color:var(--muted)}
+kbd{font-family:var(--mono); font-size:.72rem; background:#eee5d4; border:1px solid var(--line-2); border-bottom-width:2px; border-radius:5px; padding:1px 5px}
+
+/* results */
+.result{background:var(--card); border:1px solid var(--line); border-radius:20px; padding:30px; box-shadow:var(--shadow); text-align:center}
+.ring{
+  width:150px; height:150px; border-radius:50%; margin:6px auto 14px; display:grid; place-items:center;
+  background:conic-gradient(var(--teal) calc(var(--p)*1%), #e8dfcb 0);
+}
+.ring .in{width:118px; height:118px; border-radius:50%; background:var(--card); display:grid; place-items:center}
+.ring b{font-family:var(--serif); font-size:2rem; color:var(--teal-d); line-height:1}
+.ring small{font-size:.7rem; color:var(--muted); display:block}
+.result h2{margin:4px 0 2px; font-size:1.55rem}
+.result .verdict{color:var(--muted); margin:0 0 12px; font-size:.95rem}
+.brk{display:grid; grid-template-columns:1fr 1fr; gap:8px 22px; text-align:left; margin:18px auto 4px; max-width:520px; font-size:.86rem}
+.brk div{display:flex; justify-content:space-between; border-bottom:1px dashed var(--line); padding:5px 0}
+.misslist{text-align:left; max-width:640px; margin:18px auto 0}
+.misslist h3{font-size:.95rem; color:var(--red); margin:0 0 6px}
+.misslist ol{font-size:.86rem; padding-left:1.2em; color:#3b5047}
+.misslist li{margin:.35em 0}
+.result .cta{justify-content:center; margin-top:22px}
+
+/* ---------- FLASHCARDS ---------- */
+.fc-wrap{max-width:660px; margin:0 auto; text-align:center}
+.fc-wrap h2{font-size:1.6rem; margin:0 0 4px}
+.fc-wrap .lede{color:var(--muted); margin:0 0 22px}
+.fc{
+  perspective:1400px; height:300px; cursor:pointer; margin-bottom:16px;
+}
+.fc-inner{position:relative; width:100%; height:100%; transition:transform .5s cubic-bezier(.2,.7,.2,1); transform-style:preserve-3d}
+.fc.flipped .fc-inner{transform:rotateY(180deg)}
+.fc-face{
+  position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden;
+  border-radius:18px; border:1px solid var(--line); box-shadow:var(--shadow);
+  display:flex; flex-direction:column; justify-content:center; align-items:center; padding:30px;
+  background:var(--card);
+}
+.fc-face .hint{position:absolute; bottom:14px; font-size:.72rem; color:#9a8b6d; letter-spacing:.08em; text-transform:uppercase}
+.fc-front b{font-family:var(--serif); font-size:clamp(1.4rem,4vw,2rem); color:var(--teal-d); font-weight:600; max-width:90%}
+.fc-front .zh{font-size:.95rem; margin-top:8px}
+.fc-back{transform:rotateY(180deg); background:linear-gradient(170deg,#0f5147,#0b3b33); color:#f2ecdd; text-align:left; font-size:.98rem; line-height:1.55}
+.fc-back b{color:#f0c987}
+.fc-back .hint{color:#8fb3a5}
+.fc-controls{display:flex; justify-content:center; align-items:center; gap:10px}
+.fc-controls .btn{background:#efe7d7; color:var(--ink); border:1px solid var(--line-2); padding:10px 18px}
+.fc-controls .btn:hover{background:#e6dcc8}
+.fc-count{font-size:.82rem; color:var(--muted); min-width:70px}
+
+/* footer */
+footer{border-top:1px solid var(--line); padding:26px 0 46px; color:#7a8a81; font-size:.8rem}
+footer .wrap{display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap}
+
+/* ---------- RESPONSIVE / PRINT ---------- */
+@media(max-width:560px){
+  body{font-size:16px}
+  .note{padding:20px 18px}
+  .hero{padding:34px 0 30px}
+  .qcard{padding:18px}
+  .brk{grid-template-columns:1fr}
+  .statsbar{gap:14px}
+}
+@media print{
+  .tabs,.hero .cta,.quiz-shell,#cards,.fc-controls,footer .share{display:none!important}
+  body{background:#fff;font-size:11pt}
+  .hero{background:#fff;color:#000;padding:0 0 10px}
+  .hero h1{color:#000}.hero .sub,.chips,.eyebrow{display:none}
+  .panel{display:block!important;padding:0}
+  .note,.intro,.cheat-card{box-shadow:none;break-inside:avoid;page-break-inside:avoid}
+  #notes .subnav{display:none}
+  a{color:#000;text-decoration:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">NURS2325 · Lecture 8 · Exam revision</div>
+    <h1>Gallbladder &amp; <em>Pancreas</em></h1>
+    <p class="sub">Cholecystitis, gallstones, cholecystectomy nursing care and acute pancreatitis — explained concept by concept, then tested with a mixed-option quiz that re-asks whatever you get wrong.</p>
+    <div class="chips">
+      <span class="chip">13 lecture slides</span>
+      <span class="chip">50 mixed MCQs</span>
+      <span class="chip">24 flashcards</span>
+      <span class="chip">Bilingual key terms</span>
+    </div>
+    <div class="cta">
+      <button class="btn btn-primary" data-tab="quiz" data-start="mix">Start the quiz →</button>
+      <button class="btn btn-ghost" data-tab="notes">Read the concepts</button>
+      <button class="btn btn-ghost" data-tab="cheat">1-page cheat sheet</button>
+    </div>
+    <div class="note-line">Works offline · single file · open in Chrome or Safari · progress saved on this device</div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Sections">
+  <div class="inner" role="tablist">
+    <button class="tabbtn" role="tab" data-tab="notes" aria-selected="true">📖 Concepts</button>
+    <button class="tabbtn" role="tab" data-tab="cheat" aria-selected="false">⚡ Cheat sheet</button>
+    <button class="tabbtn" role="tab" data-tab="quiz" aria-selected="false">🧠 Quiz</button>
+    <button class="tabbtn" role="tab" data-tab="cards" aria-selected="false">🗂 Flashcards</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ================= NOTES ================= -->
+<section class="panel active" id="notes" role="tabpanel">
+
+  <div class="intro">
+    <h2>How to use this pack</h2>
+    <ol>
+      <li><b>Read the concepts once</b> — each section answers <i>what it is, why it happens, and what you would see</i>, not just a list.</li>
+      <li><b>Skim the cheat sheet</b> the night before — numbers, red flags and distinctions are what MCQs test.</li>
+      <li><b>Run the mixed quiz</b> until you score ≥ 90%. Wrong answers are fed back into the queue automatically, so the quiz keeps reminding you until the concept sticks.</li>
+    </ol>
+  </div>
+
+  <div class="subnav">
+    <a href="#s1">1 · Anatomy</a>
+    <a href="#s2">2 · Cholecystitis</a>
+    <a href="#s3">3 · Gallstones</a>
+    <a href="#s4">4 · Manifestations</a>
+    <a href="#s5">5 · Investigations</a>
+    <a href="#s6">6 · Treatment</a>
+    <a href="#s7">7 · Surgery</a>
+    <a href="#s8">8 · Post-op care</a>
+    <a href="#s9">9 · Pancreatitis</a>
+    <a href="#s10">10 · Pancreatitis signs</a>
+    <a href="#s11">11 · Pancreatitis labs</a>
+    <a href="#s12">12 · Pancreatitis Rx</a>
+    <a href="#s13">13 · Compare</a>
+    <a href="#s14">14 · Numbers</a>
+    <a href="#s15">15 · Traps</a>
+  </div>
+
+  <!-- 1 -->
+  <article class="note" id="s1">
+    <h2><span class="n">01</span>The 60-second anatomy</h2>
+    <p class="lede">Every symptom in this lecture comes from the plumbing. Learn the pipes and the rest follows.</p>
+    <ul>
+      <li><b>Bile route:</b> liver → right &amp; left hepatic ducts → common hepatic duct → <b>+ cystic duct</b> → <b>common bile duct (CBD)</b> → joins the pancreatic duct at the <b>ampulla of Vater</b> → duodenum, guarded by the <b>sphincter of Oddi</b>.</li>
+      <li><b>Gallbladder:</b> a pear-shaped sac under the liver. It stores and <i>concentrates</i> bile (about 50 mL), then squeezes it out when <b>cholecystokinin (CCK)</b> rises after a fatty meal.</li>
+      <li><b>Pancreas:</b> retroperitoneal gland — head sits in the C-loop of the duodenum, tail reaches the spleen. <b>Exocrine</b> part makes amylase, lipase and protease zymogens; <b>endocrine</b> islets make insulin and glucagon.</li>
+    </ul>
+    <div class="callout why">
+      <span class="lbl">Why the anatomy matters</span>
+      <p>A stone stuck at the <b>cystic duct</b> → cholecystitis. A stone stuck at the <b>distal CBD</b> → jaundice, cholangitis, or gallstone pancreatitis. A blocked <b>pancreatic duct</b> + prematurely activated enzymes → autodigestion of the pancreas.</p>
+    </div>
+    <div class="callout pearl">
+      <span class="lbl">Exam pearl</span>
+      <p>Gallbladder pain refers to the <b>right shoulder and scapula</b> because the inflamed gallbladder irritates the diaphragm, whose sensory nerve is the <b>phrenic nerve (C3–C5)</b>. Pancreatic pain goes <b>straight through to the back</b> because the pancreas is retroperitoneal.</p>
+    </div>
+  </article>
+
+  <!-- 2 -->
+  <article class="note" id="s2">
+    <h2><span class="n">02</span>Cholecystitis — three types you must separate</h2>
+    <p class="lede">Same organ, three different mechanisms. The MCQs love asking which type fits which patient.</p>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Type</th><th>What it is</th><th>Typical trigger</th><th>Key point</th></tr></thead>
+        <tbody>
+          <tr><td><b>Acute calculous</b> (90–95%)</td><td>Acute inflammation of the gallbladder caused by <b>gallstone obstruction</b></td><td>Stone impacts the cystic duct</td><td>Bacteria are usually <b>secondary</b> and can progress to empyema</td></tr>
+          <tr><td><b>Acalculous</b></td><td>Acute inflammation <b>without</b> gallstones</td><td>Major surgery, severe trauma, severe burns (also sepsis, critical illness, TPN, prolonged fasting)</td><td>Patient is already very sick; higher risk of gangrene/perforation; harder to diagnose</td></tr>
+          <tr><td><b>Chronic</b></td><td>Gallbladder becomes <b>thickened, rigid and fibrotic</b> and functions poorly</td><td>Repeated attacks, calculi, chronic irritation</td><td>Not an acute emergency — chronic pain, fat intolerance, poor contraction</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>The acute calculous cascade (understand, don't memorise)</h3>
+    <ol>
+      <li>Stone blocks the cystic duct → bile cannot leave → <b>stasis and distension</b>.</li>
+      <li>Rising pressure compresses the wall's blood supply → <b>ischaemia</b> and inflammation.</li>
+      <li>Chemical inflammation (prostaglandins) → oedema, wall thickening, pain.</li>
+      <li>In 50–85%, bacteria ascend or seed the stagnant bile (<i>E. coli</i>, <i>Klebsiella</i>, <i>Enterococcus</i>) → <b>empyema</b> (purulent effusion), gangrene, perforation.</li>
+    </ol>
+    <div class="callout trap">
+      <span class="lbl">Trap</span>
+      <p>“Acute cholecystitis is an infection” is <b>false</b>. It is primarily an <b>obstruction + inflammation</b> problem; infection is a secondary complication. This is why the answer to “most common cause” is always the <b>stone</b>, not bacteria.</p>
+    </div>
+  </article>
+
+  <!-- 3 -->
+  <article class="note" id="s3">
+    <h2><span class="n">03</span>Gallstones (cholelithiasis) &amp; their complications</h2>
+    <p class="lede">Most people with stones have no symptoms. Trouble starts when a stone moves and blocks something.</p>
+    <h3>Stone types</h3>
+    <ul>
+      <li><b>Cholesterol</b> — most common overall; formed from supersaturated bile (obesity, oestrogen, rapid weight loss, fasting).</li>
+      <li><b>Pigment</b> — <b>black</b> from chronic haemolysis (sickle cell, thalassaemia, spherocytosis); <b>brown</b> from bile infection/parasites in the ducts.</li>
+      <li><b>Mixed</b> — cholesterol + pigment + calcium salts.</li>
+    </ul>
+    <h3>Risk factors — the “4 Fs” plus</h3>
+    <p><b>F</b>emale, <b>F</b>orty, <b>F</b>at, <b>F</b>ertile (pregnancy/oestrogen), plus family history, rapid weight loss, prolonged fasting/TPN, ileal disease or resection (Crohn's), and haemolytic disorders.</p>
+
+    <h3>Biliary colic vs acute cholecystitis</h3>
+    <div class="tw">
+      <table>
+        <thead><tr><th></th><th>Biliary colic</th><th>Acute cholecystitis</th></tr></thead>
+        <tbody>
+          <tr><td>Cause</td><td>Stone transiently obstructs, then falls back</td><td>Stone stays impacted → inflammation</td></tr>
+          <tr><td>Pain</td><td>Postprandial RUQ, colicky, lasts minutes–hours, resolves</td><td>Constant RUQ, &gt; 4–6 h, worse on movement/breathing</td></tr>
+          <tr><td>Fever / WBC</td><td>Absent / normal</td><td>Present / raised</td></tr>
+          <tr><td>Murphy's sign</td><td>Negative</td><td>Positive</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Complications to recognise</h3>
+    <ul>
+      <li><b>Choledocholithiasis</b> — stone in the CBD → obstructive jaundice (dark urine, pale stools, pruritus), raised bilirubin and ALP.</li>
+      <li><b>Cholangitis</b> — infected obstructed duct. <b>Charcot's triad</b>: fever + RUQ pain + jaundice. <b>Reynolds' pentad</b> adds hypotension + altered mental state = septic emergency.</li>
+      <li><b>Gallstone pancreatitis</b> — stone at the ampulla blocks the pancreatic duct.</li>
+      <li><b>Gallstone ileus</b> — a large stone erodes into the bowel and obstructs it (usually terminal ileum).</li>
+      <li><b>Empyema / gangrene / perforation</b> — the gallbladder itself.</li>
+    </ul>
+    <div class="callout pearl">
+      <span class="lbl">Exam pearl</span>
+      <p><b>Charcot = 3</b> (fever, RUQ pain, jaundice). <b>Reynolds = 5</b> (adds low BP + confusion). If you see hypotension or confusion with jaundice, the answer is <b>urgent biliary drainage (ERCP)</b>, not elective surgery.</p>
+    </div>
+  </article>
+
+  <!-- 4 -->
+  <article class="note" id="s4">
+    <h2><span class="n">04</span>Clinical manifestations of acute cholecystitis</h2>
+    <p class="lede">Exactly what the slide lists — with the reason behind each finding.</p>
+    <ul>
+      <li><b>RUQ pain</b> — distended, inflamed gallbladder stretching its capsule.</li>
+      <li><b>Aggravated by movement and breathing</b> — the inflamed organ rubs against the diaphragm and peritoneum. This is the basis of <b>Murphy's sign</b>.</li>
+      <li><b>Initially colicky</b> — early intermittent obstruction; it becomes constant as inflammation sets in.</li>
+      <li><b>Radiates to the right shoulder and scapula</b> — phrenic nerve referral (C3–C5).</li>
+      <li><b>Nausea and vomiting</b> — reflex ileus and biliary stimulation.</li>
+      <li><b>Peritoneal signs</b> — guarding and tenderness as inflammation reaches the peritoneum.</li>
+      <li><b>Fever</b> — inflammatory/ Infectious response; a high swinging fever with rigors suggests empyema or cholangitis.</li>
+    </ul>
+
+    <h3>Murphy's sign — how to do it and what it means</h3>
+    <p>Place your hand under the right costal margin and ask the patient to take a deep breath. Normally the gallbladder moves down under your hand. If it is inflamed, the patient <b>abruptly stops breathing in</b> (inspiratory arrest) because of the pain. <b>Positive Murphy's = acute cholecystitis</b> until proven otherwise.</p>
+    <div class="callout trap">
+      <span class="lbl">Trap</span>
+      <p>Murphy's sign is <b>inspiratory arrest</b> — not rebound tenderness, not pain on hip flexion. Elderly, diabetic and immunocompromised patients may have <b>no fever and no classic Murphy's</b>, so a soft abdomen does not exclude the diagnosis.</p>
+    </div>
+  </article>
+
+  <!-- 5 -->
+  <article class="note" id="s5">
+    <h2><span class="n">05</span>Investigations</h2>
+    <p class="lede">Match the test to the question you are asking: is it inflammation? is the duct blocked? is the pancreas involved?</p>
+    <h3>Blood tests</h3>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Test</th><th>What it tells you</th></tr></thead>
+        <tbody>
+          <tr><td><b>WBC</b> ↑</td><td>Inflammation / infection</td></tr>
+          <tr><td><b>CRP</b> ↑</td><td>Inflammation; used to track severity</td></tr>
+          <tr><td><b>Bilirubin, ALP, GGT</b> ↑</td><td>Cholestasis — suggests a CBD stone or bile duct injury</td></tr>
+          <tr><td><b>Amylase / lipase</b> ↑</td><td>Pancreatic involvement (gallstone pancreatitis)</td></tr>
+          <tr><td><b>Blood cultures</b></td><td>If febrile/septic — guide antibiotics</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Imaging — which one and why</h3>
+    <ul>
+      <li><b>Abdominal ultrasound</b> — <b>first-line</b>. Shows stones, wall thickening (&gt; 3 mm), pericholecystic fluid and a sonographic Murphy's sign.</li>
+      <li><b>HIDA scan</b> — if ultrasound is equivocal; non-visualisation of the gallbladder means the cystic duct is obstructed.</li>
+      <li><b>CT</b> — complications (perforation, abscess) and severity of pancreatitis.</li>
+      <li><b>MRCP</b> — non-invasive look at the bile ducts for CBD stones.</li>
+      <li><b>ERCP</b> — both diagnosis <i>and</i> treatment: removes CBD stones, places a stent, drains cholangitis.</li>
+      <li><b>Plain AXR / chest X-ray</b> — ileus, free air, basal pneumonia, pleural effusion.</li>
+    </ul>
+    <div class="callout pearl">
+      <span class="lbl">Exam pearl</span>
+      <p>“Best initial imaging for suspected gallstones” → <b>ultrasound</b>. “Best test for a CBD stone when you may also need to treat it” → <b>ERCP</b>. “Best test for pancreatic necrosis” → <b>contrast CT</b> (after 72 h).</p>
+    </div>
+  </article>
+
+  <!-- 6 -->
+  <article class="note" id="s6">
+    <h2><span class="n">06</span>Treatment of gallstones</h2>
+    <p class="lede">Supportive care first, definitive removal when the patient is fit — with two niche options for patients who are not.</p>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Option</th><th>What it does</th><th>Who it is for</th></tr></thead>
+        <tbody>
+          <tr><td><b>Supportive care</b></td><td>IV fluids, NG suction, analgesia, antibiotics</td><td>Acute attack while awaiting surgery</td></tr>
+          <tr><td><b>Oral dissolution</b> (UDCA, CDCA)</td><td>Bile acids dissolve cholesterol stones</td><td>Small, non-calcified cholesterol stones + functioning gallbladder; takes months, high recurrence</td></tr>
+          <tr><td><b>ERCP</b></td><td>Removes stones from the CBD, relieves obstruction</td><td>CBD stones, cholangitis, gallstone pancreatitis with obstruction</td></tr>
+          <tr><td><b>Laparoscopic cholecystectomy</b></td><td>Removes the gallbladder — definitive cure</td><td>Fit patient with symptomatic stones; ideally within 24–72 h of acute cholecystitis</td></tr>
+          <tr><td><b>Open cholecystectomy</b></td><td>Open removal</td><td>Unfit for laparoscopy, complex anatomy, conversion</td></tr>
+          <tr><td><b>Cholecystostomy</b></td><td>Percutaneous drain into the gallbladder</td><td>Frail/high-risk patient who cannot tolerate surgery — temporising measure</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Supportive details from the lecture</h3>
+    <ul>
+      <li><b>IV fluids</b> — replace losses from vomiting and poor intake.</li>
+      <li><b>NG suction</b> — decompresses the stomach when there is vomiting or ileus.</li>
+      <li><b>Analgesia</b> — NSAIDs or oral antispasmodics; treat pain early so the patient can breathe and mobilise.</li>
+      <li><b>Antibiotics</b> — for infection; they do not dissolve stones and are not a definitive treatment.</li>
+    </ul>
+    <div class="callout trap">
+      <span class="lbl">Trap</span>
+      <p>UDCA/CDCA only work on <b>cholesterol</b> stones, and only while the gallbladder still functions. They are <b>not</b> treatment for acute cholecystitis, pigment stones, or CBD stones. Recurrence after stopping is common.</p>
+    </div>
+  </article>
+
+  <!-- 7 -->
+  <article class="note" id="s7">
+    <h2><span class="n">07</span>Cholecystectomy — complications</h2>
+    <p class="lede">The operation is common and safe, but the complication list is short, specific, and highly examinable.</p>
+    <ul>
+      <li><b>Bleeding</b> — from the cystic artery or liver bed.</li>
+      <li><b>Infection</b> — wound, intra-abdominal abscess, cholangitis.</li>
+      <li><b>Bile duct injury</b> — the classic laparoscopic complication; can cause bile leak or stricture.</li>
+      <li><b>Liver injury</b> — retraction or trocar trauma.</li>
+      <li><b>Scar and numbness</b> at the incision/port sites.</li>
+      <li><b>Incisional hernia</b> — bulging of organ/tissue through the wound, especially after open surgery.</li>
+    </ul>
+    <p><span class="tag">Add-on</span> Also think: retained CBD stone, bile leak, post-cholecystectomy syndrome (persistent RUQ pain/dyspepsia), DVT and atelectasis from immobility.</p>
+    <div class="callout trap">
+      <span class="lbl">Red flag after surgery</span>
+      <p><b>Persistent RUQ pain + fever + jaundice + abdominal distension</b> after cholecystectomy = suspect <b>bile duct injury or bile leak</b>. Report it; do not reassure the patient that “it is just wind”.</p>
+    </div>
+  </article>
+
+  <!-- 8 -->
+  <article class="note" id="s8">
+    <h2><span class="n">08</span>Post-operative nursing care</h2>
+    <p class="lede">The lecture's three headings — general care, relieving pain, preventing infection — are the framework. Learn the <i>why</i> for each action.</p>
+
+    <h3>1 · General care — what you assess</h3>
+    <ul>
+      <li><b>Vital signs and level of consciousness</b> — early warning of haemorrhage, sepsis, anaesthetic complications.</li>
+      <li><b>Pain level</b> — location, intensity, character; new severe pain is a red flag, not just a comfort issue.</li>
+      <li><b>Wound / puncture sites</b> — look for bleeding, haematoma, discharge, dehiscence.</li>
+      <li><b>Drain or T-tube patency, security and drainage</b> — if a CBD exploration was also performed. Note amount, colour, odour.</li>
+      <li><b>Intake and output</b> — urine output, vomit, drain losses; guides fluid replacement.</li>
+      <li><b>Post-operative nausea and vomiting</b> — aspiration risk, dehydration, electrolyte loss.</li>
+    </ul>
+    <p><b>Early ambulation</b> is encouraged to <b>prevent thromboembolism</b>, <b>facilitate voiding</b>, and <b>stimulate peristalsis</b>. Those three reasons are a classic short-answer question.</p>
+    <p><b>Monitor for complications:</b> incisional infection, haemorrhage, and bile duct injury — the latter shows as <b>persistent pain, fever, abdominal distension, nausea, anorexia, or jaundice</b>.</p>
+
+    <h3>2 · Relieving pain</h3>
+    <ol>
+      <li>Assess pain location, level and characteristics.</li>
+      <li>Give prescribed analgesia; monitor PCA if used.</li>
+      <li>Encourage <b>splinting</b> the incision when moving or coughing — reduces pain and protects the wound.</li>
+      <li>Ambulate as soon as prescribed — reduces abdominal distension and promotes bowel motility (which also reduces gas pain).</li>
+      <li>Teach activity timelines: <b>5–7 days</b> to usual activities after <b>laparoscopic</b> cholecystectomy; <b>4–6 weeks</b> after <b>open</b> surgery. Sexual activity when pain has reduced. Driving, heavy lifting, showers/baths per surgeon's protocol.</li>
+    </ol>
+
+    <h3>3 · Preventing infection</h3>
+    <ul>
+      <li>Assess dressings for <b>increased or purulent drainage</b>.</li>
+      <li>Assess drain / T-tube site — amount, colour, odour.</li>
+      <li>Assess bile drainage from the T-tube into the bile bag; <b>report a decrease in drainage</b> (may mean obstruction or dislodgement).</li>
+      <li>Maintain <b>T-tube patency and security</b> — never irrigate without an order.</li>
+      <li>Report <b>RUQ pain, abdominal distension, fever, chills or jaundice</b> — possible bile duct injury.</li>
+      <li>Give antibiotics as prescribed.</li>
+      <li>Encourage <b>incentive spirometer, coughing and deep breathing, and ambulation</b> — prevents pulmonary infection/atelectasis.</li>
+    </ul>
+
+    <h3>T-tube care — the details examiners expect</h3>
+    <ul>
+      <li>Placed in the <b>common bile duct</b> after CBD exploration; drains bile by <b>gravity</b> into a bag kept <b>below the incision</b>.</li>
+      <li>Expect roughly <b>300–500 mL/day</b> initially, then decreasing; note colour (golden-brown/green) and odour.</li>
+      <li><b>Report:</b> sudden drop or absence of drainage, &gt; 500 mL/day, bile leaking around the tube, fever, jaundice, dark urine or pale stools.</li>
+      <li>Keep the tube secured and free of kinks; check the skin around it. A clamping trial precedes removal, per protocol.</li>
+    </ul>
+  </article>
+
+  <!-- 9 -->
+  <article class="note" id="s9">
+    <h2><span class="n">09</span>Acute pancreatitis — the mechanism</h2>
+    <p class="lede">One sentence explains every sign: <b>the pancreas digests itself</b>, and the resulting inflammation leaks fluid and inflammatory mediators into the whole body.</p>
+    <h3>Autodigestion cascade</h3>
+    <ol>
+      <li>A trigger (stone, alcohol, etc.) injures acinar cells or blocks duct outflow.</li>
+      <li><b>Trypsinogen is activated to trypsin inside the pancreas</b> instead of the duodenum.</li>
+      <li>Trypsin activates the other zymogens — lipase, phospholipase A2, elastase.</li>
+      <li>Enzymes digest pancreatic tissue → oedema, haemorrhage, <b>fat necrosis</b> (fat saponification also binds calcium).</li>
+      <li>Inflammatory mediators leak into the circulation → <b>capillary leak and third-spacing</b> → hypovolaemia, tachycardia, hypotension, ARDS, acute kidney injury, multi-organ failure.</li>
+    </ol>
+    <h3>Causes — “I GET SMASHED”</h3>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Letter</th><th>Cause</th><th>Note</th></tr></thead>
+        <tbody>
+          <tr><td>I</td><td>Idiopathic</td><td>After excluding everything else</td></tr>
+          <tr><td>G</td><td><b>Gallstones</b></td><td>Stone at the ampulla; ~40% of cases</td></tr>
+          <tr><td>E</td><td><b>Ethanol (alcohol)</b></td><td>~30–40%; often after a binge</td></tr>
+          <tr><td>T</td><td>Trauma</td><td>Blunt abdominal injury, surgery</td></tr>
+          <tr><td>S</td><td>Steroids</td><td>Drug-induced</td></tr>
+          <tr><td>M</td><td>Mumps</td><td>Classic infectious cause (also other viruses)</td></tr>
+          <tr><td>A</td><td>Autoimmune</td><td>IgG4 disease, autoimmune pancreatitis</td></tr>
+          <tr><td>S</td><td>Scorpion sting</td><td>Rare but exam-famous</td></tr>
+          <tr><td>H</td><td>Hyperlipidaemia / hypercalcaemia / hypothermia</td><td>Triglycerides &gt; 11 mmol/L; high calcium</td></tr>
+          <tr><td>E</td><td>ERCP</td><td>Post-procedure, usually mild</td></tr>
+          <tr><td>D</td><td>Drugs</td><td>e.g. azathioprine, valproate, some HIV drugs</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout pearl">
+      <span class="lbl">Exam pearl</span>
+      <p>In adults, <b>gallstones and alcohol account for about 80%</b> of acute pancreatitis. In a young person, think alcohol, trauma, or a metabolic cause; in an older person with jaundice, think <b>gallstone</b>.</p>
+    </div>
+  </article>
+
+  <!-- 10 -->
+  <article class="note" id="s10">
+    <h2><span class="n">10</span>Clinical manifestations of acute pancreatitis</h2>
+    <p class="lede">The slide's list is a picture of a patient in pain, hypovolaemic and systematically inflamed. Link each sign to its mechanism.</p>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Finding</th><th>Why it happens</th></tr></thead>
+        <tbody>
+          <tr><td><b>Steady, boring upper abdominal pain radiating through to the back</b></td><td>Retroperitoneal inflammation and oedema stretching the capsule; splanchnic nerve afferents</td></tr>
+          <tr><td><b>Acutely ill and sweaty</b></td><td>Pain, SIRS, sympathetic activation</td></tr>
+          <tr><td><b>Tachycardia (100–140/min)</b></td><td>Hypovolaemia from third-spacing, pain, fever</td></tr>
+          <tr><td><b>Respiration shallow and rapid</b></td><td>Splinting from pain, pleural effusion, early ARDS</td></tr>
+          <tr><td><b>BP transiently high or low with significant postural hypotension</b></td><td>Third-spacing and vasodilation; a fall on standing is an early warning of hypovolaemia</td></tr>
+          <tr><td><b>Fever with raised WBC</b></td><td>Systemic inflammatory response; infection if sustained</td></tr>
+          <tr><td><b>Marked upper abdominal tenderness</b></td><td>Retroperitoneal inflammation</td></tr>
+          <tr><td><b>Ascites (pancreatic ascites)</b></td><td>Exudate leaking from the inflamed gland</td></tr>
+          <tr><td><b>Grey Turner's sign</b> — flank ecchymosis</td><td>Extravasation of haemorrhagic exudate into the retroperitoneum</td></tr>
+          <tr><td><b>Cullen's sign</b> — periumbilical ecchymosis</td><td>Same process tracking along the falciform ligament</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout pearl">
+      <span class="lbl">Exam pearl</span>
+      <p><b>Grey Turner = flanks</b> (think “grey flannel on the sides”). <b>Cullen = umbilicus</b> (think “Cullen's belly button”). Both mean <b>retroperitoneal haemorrhage</b>, are <b>late</b> signs, and indicate <b>severe</b> disease.</p>
+    </div>
+    <p><span class="tag">Add-on</span> Also expect nausea/vomiting, ileus (absent bowel sounds, distension), jaundice if the bile duct is obstructed, and <b>hypocalcaemia</b> (perioral tingling, Chvostek's or Trousseau's sign) from fat saponification.</p>
+  </article>
+
+  <!-- 11 -->
+  <article class="note" id="s11">
+    <h2><span class="n">11</span>Investigations in pancreatitis</h2>
+    <p class="lede">The lecture's lab list looks random until you group it: inflammation, biliary obstruction, pancreatic injury, and dehydration/sequestration.</p>
+    <h3>Blood results and what they mean</h3>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Finding</th><th>Interpretation</th></tr></thead>
+        <tbody>
+          <tr><td><b>WBC ↑</b></td><td>Inflammation; very high suggests infection/severe disease</td></tr>
+          <tr><td><b>Serum lipase ↑ (or amylase ↑)</b></td><td>Pancreatic enzyme leak — the diagnostic marker</td></tr>
+          <tr><td><b>Glucose ↑</b></td><td>Islet cell injury, stress response, catecholamines</td></tr>
+          <tr><td><b>Bilirubin, ALP ↑</b></td><td>Biliary obstruction — points to a gallstone cause</td></tr>
+          <tr><td><b>LDH, AST, ALT ↑</b></td><td>Tissue injury; ALT &gt; 150 U/L strongly suggests gallstone aetiology</td></tr>
+          <tr><td><b>Potassium ↑ or ↓</b></td><td>Variable: ↑ with acidosis/tissue breakdown, ↓ with vomiting — the slide lists both, so do not assume one direction</td></tr>
+          <tr><td><b>Cholesterol ↑</b></td><td>Hypertriglyceridaemia is a cause and a consequence</td></tr>
+          <tr><td><b>Albumin, calcium, sodium, magnesium, potassium ↓</b></td><td>Dehydration, vomiting, third-spacing; calcium also falls with fat necrosis</td></tr>
+          <tr><td><b>CRP ↑</b></td><td>Severity marker; a high CRP at 48 h suggests severe pancreatitis</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Lipase vs amylase — the classic comparison</h3>
+    <ul>
+      <li><b>Lipase</b> — more <b>specific</b> to the pancreas, rises within 4–8 h, stays elevated <b>8–14 days</b>. Preferred.</li>
+      <li><b>Amylase</b> — rises earlier (6–12 h) but also comes from salivary glands and gut; elevated in <b>mumps, renal failure, bowel ischaemia, perforation</b>; normalises in 3–5 days. Less specific, easily missed if the patient presents late.</li>
+      <li>Neither enzyme correlates with severity — use clinical signs, CRP and scoring systems.</li>
+    </ul>
+    <h3>Imaging</h3>
+    <ul>
+      <li><b>Abdominal X-ray</b> — “sentinel loop” of dilated bowel, ileus; excludes perforation.</li>
+      <li><b>Ultrasound</b> — look for <b>gallstones</b>; quick, no radiation.</li>
+      <li><b>Contrast CT</b> — severity, pancreatic necrosis, collections; best after 72 h (early CT underestimates necrosis).</li>
+      <li><b>MRCP</b> — CBD stones, duct anatomy, collections.</li>
+      <li><b>ERCP</b> — therapeutic when there is cholangitis or persistent obstruction.</li>
+      <li><b>EUS</b> — small stones, occult causes.</li>
+      <li><b>Chest X-ray</b> — pleural effusion, ARDS, basal pneumonia.</li>
+    </ul>
+    <div class="callout trap">
+      <span class="lbl">Trap</span>
+      <p>A <b>normal amylase does not exclude pancreatitis</b> (late presentation, hypertriglyceridaemia). And enzyme levels do <b>not</b> tell you how sick the patient is — that is a clinical/CT/CRP judgement.</p>
+    </div>
+  </article>
+
+  <!-- 12 -->
+  <article class="note" id="s12">
+    <h2><span class="n">12</span>Medical treatment of acute pancreatitis</h2>
+    <p class="lede">The whole treatment is: <b>replace the fluid, kill the pain, rest the gut, feed it early, and only treat infection when it is there.</b></p>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Intervention</th><th>Details from the lecture</th><th>Rationale / nursing monitor</th></tr></thead>
+        <tbody>
+          <tr><td><b>Early goal-directed fluid resuscitation</b></td><td>Aggressive: <b>250–500 mL/hour</b> of isotonic crystalloid, ideally <b>Lactated Ringer's</b>, for the first <b>12–24 hours</b> unless contraindicated by cardiac/renal disease</td><td>Third-spacing causes profound hypovolaemia; LR is balanced and may reduce inflammation. Monitor HR, BP, urine output, lung sounds — avoid overload</td></tr>
+          <tr><td><b>Antibiotics</b></td><td>To treat infection in the pancreas or surrounding tissue</td><td><b>Not routine prophylaxis.</b> Watch for fever, rising WBC, gas in collections</td></tr>
+          <tr><td><b>Analgesia</b></td><td>Parenteral opioids such as <b>hydromorphone or fentanyl</b></td><td>Pain drives tachycardia and splinting; reassess sedation and respiratory rate</td></tr>
+          <tr><td><b>Antiemetics</b></td><td>To relieve nausea and vomiting</td><td>Prevents aspiration and further fluid/electrolyte loss</td></tr>
+          <tr><td><b>Nutritional support</b></td><td><b>Early enteral nutrition</b>, then an oral <b>low-residue, low-fat, soft diet</b></td><td>Enteral feeding maintains gut integrity and reduces infection; TPN is reserved for when enteral is impossible</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><span class="tag">Add-on</span> Also: NG tube if persistent vomiting/ileus; correct calcium and potassium; monitor glucose; ERCP for cholangitis or persistent CBD obstruction; surgery (step-up approach) for infected necrosis; monitor for ARDS, AKI and shock.</p>
+    <div class="callout pearl">
+      <span class="lbl">Exam pearl</span>
+      <p>The old rule “nil by mouth until the lipase normalises” is <b>wrong</b>. Current practice is <b>early enteral feeding</b> (within 24–48 h) as soon as the patient tolerates it. “Rest the pancreas” does not mean starve the patient.</p>
+    </div>
+  </article>
+
+  <!-- 13 -->
+  <article class="note" id="s13">
+    <h2><span class="n">13</span>Cholecystitis vs pancreatitis — side by side</h2>
+    <p class="lede">This table answers most “which is it?” questions.</p>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Feature</th><th>Acute cholecystitis</th><th>Acute pancreatitis</th></tr></thead>
+        <tbody>
+          <tr><td>Pain</td><td>RUQ, constant, colicky onset; worse on movement/breathing</td><td>Epigastric, steady and boring; radiates through to the back</td></tr>
+          <tr><td>Radiation</td><td>Right shoulder / scapula</td><td>Back</td></tr>
+          <tr><td>Key sign</td><td>Murphy's sign</td><td>Grey Turner / Cullen (severe); epigastric tenderness</td></tr>
+          <tr><td>Fever</td><td>Common</td><td>Common, with raised WBC</td></tr>
+          <tr><td>Vomiting</td><td>Common</td><td>Common, often persistent</td></tr>
+          <tr><td>Lipase / amylase</td><td>Normal unless pancreatitis coexists</td><td>Markedly raised</td></tr>
+          <tr><td>Bilirubin / ALP</td><td>Raised if CBD stone</td><td>Raised if gallstone cause</td></tr>
+          <tr><td>First-line imaging</td><td>Ultrasound</td><td>Ultrasound (stones) + CT for severity</td></tr>
+          <tr><td>Core treatment</td><td>IV fluids, analgesia, antibiotics, cholecystectomy</td><td>Aggressive LR, analgesia, antiemetics, early enteral feeding; treat cause</td></tr>
+          <tr><td>Danger sign</td><td>Empyema, perforation, cholangitis</td><td>Shock, ARDS, AKI, haemorrhage (Grey Turner/Cullen)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+
+  <!-- 14 -->
+  <article class="note" id="s14">
+    <h2><span class="n">14</span>Numbers to remember</h2>
+    <p class="lede">Exams love a number. These are the ones that actually appeared in the lecture.</p>
+    <div class="numbers">
+      <div class="num"><b>250–500</b><span>mL/hour isotonic crystalloid (ideally LR) in early acute pancreatitis</span></div>
+      <div class="num"><b>12–24 h</b><span>Duration of aggressive fluid resuscitation before reassessment</span></div>
+      <div class="num"><b>100–140</b><span>Heart rate (beats/min) typical of acute pancreatitis</span></div>
+      <div class="num"><b>5–7 days</b><span>Return to usual activities after laparoscopic cholecystectomy</span></div>
+      <div class="num"><b>4–6 weeks</b><span>Return to usual activities after open cholecystectomy</span></div>
+      <div class="num"><b>300–500</b><span>mL/day expected initial T-tube bile drainage</span></div>
+      <div class="num"><b>3×</b><span>Lipase rise (× upper limit of normal) that supports pancreatitis</span></div>
+      <div class="num"><b>72 h</b><span>Delay before contrast CT best shows pancreatic necrosis</span></div>
+      <div class="num"><b>80%</b><span>Share of adult pancreatitis caused by gallstones + alcohol</span></div>
+    </div>
+  </article>
+
+  <!-- 15 -->
+  <article class="note" id="s15">
+    <h2><span class="n">15</span>Exam traps &amp; last-minute distinctions</h2>
+    <ul>
+      <li><b>Bacteria are secondary</b> in acute cholecystitis — the cause is obstruction.</li>
+      <li><b>Acalculous</b> = no stone, critically ill patient (burns, trauma, major surgery, sepsis, TPN).</li>
+      <li><b>Murphy's = inspiratory arrest</b>, not rebound tenderness.</li>
+      <li><b>Right shoulder</b> = gallbladder (phrenic nerve); <b>back</b> = pancreas (retroperitoneal).</li>
+      <li><b>Grey Turner = flank</b>; <b>Cullen = umbilicus</b>; both are late, severe signs.</li>
+      <li><b>Lipase &gt; amylase</b> for specificity; amylase also rises in mumps, renal failure and bowel ischaemia.</li>
+      <li><b>Antibiotics are not routine</b> in pancreatitis — only for infection.</li>
+      <li><b>Early enteral feeding</b>, not prolonged starvation or routine TPN.</li>
+      <li><b>UDCA/CDCA</b> only for small cholesterol stones with a functioning gallbladder — never for acute cholecystitis.</li>
+      <li><b>Cholecystostomy</b> is a temporising drain for the unfit patient, not a cure.</li>
+      <li>After cholecystectomy, <b>fever + jaundice + RUQ pain</b> = bile duct injury/leak until proven otherwise.</li>
+      <li>The lecture lists potassium as both <b>↑ and ↓</b> — direction depends on acidosis/tissue breakdown versus vomiting.</li>
+    </ul>
+    <div class="callout why">
+      <span class="lbl">If you remember only five things</span>
+      <p>1) Stone blocks cystic duct → cholecystitis; 2) Murphy's = inspiratory arrest; 3) pancreatitis = autodigestion, pain to the back; 4) treat pancreatitis with <b>LR 250–500 mL/h</b> + analgesia + early enteral feeding, antibiotics only for infection; 5) post-op fever + jaundice = bile duct injury.</p>
+    </div>
+  </article>
+
+  <div style="text-align:center;margin-top:30px">
+    <button class="btn btn-primary" data-tab="quiz" data-start="mix">Test yourself — start the mixed quiz →</button>
+  </div>
+</section>
+
+<!-- ================= CHEAT SHEET ================= -->
+<section class="panel" id="cheat" role="tabpanel">
+  <div class="cheat-head">
+    <div>
+      <h2>One-page cheat sheet</h2>
+      <p style="margin:4px 0 0;color:var(--muted);font-size:.92rem">Print this, or read it in the queue before the exam.</p>
+    </div>
+    <button class="btn" style="background:#efe7d7;border:1px solid var(--line-2)" onclick="window.print()">🖨 Print</button>
+  </div>
+
+  <div class="cheat-grid">
+    <div class="cheat-card">
+      <h3>🗓 Cholecystitis in one line</h3>
+      <ul>
+        <li><b>Acute calculous</b> — stone obstructs cystic duct → inflammation; bacteria secondary → empyema.</li>
+        <li><b>Acalculous</b> — no stone; after burns, trauma, major surgery, sepsis, TPN.</li>
+        <li><b>Chronic</b> — thick, rigid, fibrotic, poorly functioning.</li>
+      </ul>
+    </div>
+    <div class="cheat-card">
+      <h3>🫀 Signs &amp; symptoms</h3>
+      <ul>
+        <li>RUQ pain, worse on movement/breathing, radiates to <b>right shoulder/scapula</b>.</li>
+        <li>Nausea/vomiting, guarding, fever.</li>
+        <li><b>Murphy's sign</b> = inspiratory arrest on RUQ palpation.</li>
+      </ul>
+    </div>
+    <div class="cheat-card">
+      <h3>🔬 Work-up</h3>
+      <ul>
+        <li>WBC ↑, CRP ↑; bilirubin/ALP ↑ if CBD stone.</li>
+        <li><b>Ultrasound first</b>; HIDA if equivocal; MRCP/ERCP for duct stones; CT for complications.</li>
+      </ul>
+    </div>
+    <div class="cheat-card">
+      <h3>💊 Gallstone treatment</h3>
+      <ul>
+        <li>IV fluids, NG suction, NSAIDs/antispasmodics, antibiotics.</li>
+        <li><b>UDCA/CDCA</b> — small non-calcified cholesterol stones only.</li>
+        <li><b>Lap chole</b> = definitive (24–72 h in acute); ERCP for CBD stones; cholecystostomy if unfit.</li>
+      </ul>
+    </div>
+    <div class="cheat-card">
+      <h3>🩹 Post-op care</h3>
+      <ul>
+        <li>VS, LOC, pain, wound/ports, drain/T-tube patency, I&amp;O, PONV.</li>
+        <li>Early ambulation → ↓ DVT, helps voiding, stimulates peristalsis.</li>
+        <li>Lap chole 5–7 days; open 4–6 weeks; sexual activity when pain reduced.</li>
+        <li>Report persistent pain, fever, distension, jaundice → bile duct injury.</li>
+      </ul>
+    </div>
+    <div class="cheat-card">
+      <h3>🩺 T-tube</h3>
+      <ul>
+        <li>Gravity drainage, bag below incision; expect 300–500 mL/day then ↓.</li>
+        <li>Report ↓/absent drainage, fever, jaundice, bile leak; keep patent and secure.</li>
+      </ul>
+    </div>
+    <div class="cheat-card">
+      <h3>🔥 Pancreatitis — causes &amp; signs</h3>
+      <ul>
+        <li>Gallstones + alcohol = 80%. Also I GET SMASHED.</li>
+        <li>Steady boring epigastric pain → back; sweaty, tachycardic 100–140; shallow breathing; postural hypotension.</li>
+        <li><b>Grey Turner</b> = flank; <b>Cullen</b> = umbilicus; both = retroperitoneal bleed, severe.</li>
+      </ul>
+    </div>
+    <div class="cheat-card">
+      <h3>🧪 Pancreatitis labs</h3>
+      <ul>
+        <li><b>Lipase ↑</b> (more specific, lasts 8–14 days); amylase less specific.</li>
+        <li>Glucose, bilirubin, ALP, LDH, AST/ALT, cholesterol ↑; albumin, Ca, Na, Mg, K ↓; CRP ↑.</li>
+      </ul>
+    </div>
+    <div class="cheat-card wide">
+      <h3>💉 Pancreatitis treatment — the five-line answer</h3>
+      <ul>
+        <li><b>Fluids:</b> aggressive LR 250–500 mL/h for 12–24 h unless cardiac/renal contraindication.</li>
+        <li><b>Antibiotics:</b> only for infection of pancreas/surrounding tissue — not prophylaxis.</li>
+        <li><b>Analgesia:</b> parenteral opioids (hydromorphone/fentanyl). <b>Antiemetics</b> for nausea.</li>
+        <li><b>Nutrition:</b> early enteral feeding, then low-residue low-fat soft diet.</li>
+        <li><b>Cause:</b> ERCP for cholangitis/obstruction; treat gallstones; monitor for shock, ARDS, AKI.</li>
+      </ul>
+    </div>
+    <div class="cheat-card wide" style="background:#0f5147;color:#f2ecdd;border-color:#0f5147">
+      <h3 style="color:#f0c987">⚡ The five distinctions that win marks</h3>
+      <ul style="color:#e6eee8">
+        <li>Gallbladder pain → <b>right shoulder</b>; pancreatic pain → <b>back</b>.</li>
+        <li>Murphy's → <b>cholecystitis</b>; Grey Turner/Cullen → <b>severe pancreatitis</b>.</li>
+        <li>Amylase → non-specific; <b>lipase</b> → specific.</li>
+        <li>Cholecystitis → <b>surgery</b>; pancreatitis → <b>fluids + supportive care</b>.</li>
+        <li>Post-op fever + jaundice → <b>bile duct injury</b>, not “wind”.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= QUIZ ================= -->
+<section class="panel" id="quiz" role="tabpanel">
+  <div class="quiz-shell">
+    <div id="quizHome" class="quiz-home">
+      <h2>Mixed-answer quiz</h2>
+      <p class="lede">Every question has four plausible options — three are deliberate near-misses. Wrong answers are re-queued, so the quiz keeps asking until you get them right.</p>
+      <div class="modes">
+        <button class="mode" data-mode="mix"><b>Full mix — all 50</b><span>All topics, shuffled. Wrong answers come back later in the run.</span></button>
+        <button class="mode" data-mode="quick"><b>Rapid 15</b><span>A random 15-question sprint when you have five minutes.</span></button>
+        <button class="mode" data-mode="mistakes" id="mistakeMode"><b>Mistakes only</b><span>Re-tests the questions you previously got wrong. Unlocks after your first run.</span></button>
+        <button class="mode" data-mode="weak"><b>Weakest topics</b><span>Targets the topics where your accuracy is lowest.</span></button>
+      </div>
+      <div class="statsbar" id="statsBar"></div>
+      <div class="quiz-reminders">
+        <h3>Eight reminders before you start</h3>
+        <ul>
+          <li>Stone at cystic duct → cholecystitis.</li>
+          <li>Bacteria are secondary, not the cause.</li>
+          <li>Murphy's = inspiratory arrest.</li>
+          <li>Right shoulder = gallbladder; back = pancreas.</li>
+          <li>Grey Turner = flank; Cullen = umbilicus.</li>
+          <li>Lipase beats amylase for specificity.</li>
+          <li>Pancreatitis: LR 250–500 mL/h + early enteral feeding.</li>
+          <li>Post-op fever + jaundice = bile duct injury.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="quizPlay" hidden>
+      <div class="qtop">
+        <span id="qCounter">Question 1</span>
+        <span class="topic" id="qTopic">Topic</span>
+        <span id="qScore">0 correct</span>
+      </div>
+      <div class="bar"><i id="qBar"></i></div>
+      <div class="qcard">
+        <div class="qnum" id="qNum">Q1</div>
+        <h3 id="qText">…</h3>
+        <div class="opts" id="qOpts"></div>
+        <div class="fb" id="qFb"></div>
+        <div class="qfoot">
+          <span class="kbdhint">Press <kbd>1</kbd>–<kbd>4</kbd> to answer, <kbd>Enter</kbd> to continue</span>
+          <button class="btn btn-primary" id="qNext" hidden>Next →</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="quizDone" hidden></div>
+  </div>
+</section>
+
+<!-- ================= FLASHCARDS ================= -->
+<section class="panel" id="cards" role="tabpanel">
+  <div class="fc-wrap">
+    <h2>Flashcards</h2>
+    <p class="lede">Tap the card to flip. 24 rapid definitions — perfect for the last 10 minutes.</p>
+    <div class="fc" id="fc" tabindex="0" role="button" aria-label="Flashcard, tap to flip">
+      <div class="fc-inner">
+        <div class="fc-face fc-front"><b id="fcFront">Term</b><div class="hint">tap to flip</div></div>
+        <div class="fc-face fc-back"><div id="fcBack">Definition</div><div class="hint">tap to flip back</div></div>
+      </div>
+    </div>
+    <div class="fc-controls">
+      <button class="btn" id="fcPrev">← Previous</button>
+      <span class="fc-count" id="fcCount">1 / 24</span>
+      <button class="btn" id="fcNext">Next →</button>
+      <button class="btn" id="fcShuffle">🔀</button>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div>NURS2325 · Lecture 8 — Gallbladder &amp; Pancreas · study pack built from the lecture slides, with added clinical explanations.</div>
+    <div class="share">Share this page with your study group · works offline once saved</div>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   DATA
+   ============================================================ */
+const QUESTIONS = [
+ {t:"Cholecystitis", q:"What is the most common cause of acute cholecystitis?",
+  o:["Obstruction of the cystic duct by a gallstone","Primary bacterial infection of the bile","Reflux of pancreatic enzymes into the gallbladder","Atherosclerotic narrowing of the cystic artery"], a:0,
+  e:"Acute calculous cholecystitis accounts for 90–95% of cases. The stone blocks the cystic duct, bile stagnates, the wall becomes ischaemic and inflamed; bacteria are usually secondary. 中文：急性胆囊炎最常见是结石堵住胆囊管，细菌感染多是继发的。"},
+
+ {t:"Cholecystitis", q:"Acalculous cholecystitis is most likely in which patient?",
+  o:["A 72-year-old in intensive care after major burns, sepsis and prolonged fasting","A 35-year-old woman two hours after a fatty meal","A 50-year-old man with a known 1 cm gallstone","A 28-year-old with sickle cell disease and jaundice"], a:0,
+  e:"Acalculous cholecystitis occurs without stones, typically after major surgery, severe trauma or burns — also sepsis, critical illness and TPN. Bile stasis plus ischaemia is the mechanism. 中文：无结石性胆囊炎见于大手术、严重创伤、烧伤、脓毒症等危重病人。"},
+
+ {t:"Cholecystitis", q:"Chronic cholecystitis is best described as:",
+  o:["A thickened, rigid, fibrotic gallbladder that functions poorly","A gallbladder distended with pus","Acute transmural inflammation with gangrene","A single cholesterol polyp in a normal gallbladder"], a:0,
+  e:"Repeated attacks of inflammation, calculi or chronic irritation leave the wall thickened and fibrotic, so the gallbladder contracts poorly. 中文：慢性胆囊炎＝反复发炎后胆囊壁增厚、僵硬、纤维化、功能差。"},
+
+ {t:"Cholecystitis", q:"Empyema of the gallbladder means:",
+  o:["Accumulation of pus in the gallbladder","Gas within the gallbladder wall","Calcification of the gallbladder wall","A stone impacted at the ampulla of Vater"], a:0,
+  e:"Empyema is a purulent effusion — the gallbladder fills with pus, usually when secondary bacterial infection complicates acute cholecystitis. 中文：胆囊积脓（empyema）＝胆囊内充满脓液。"},
+
+ {t:"Cholecystitis", q:"Which statement about infection in acute cholecystitis is correct?",
+  o:["Bacterial infection is usually secondary to obstruction and can progress to empyema","Infection is the primary cause in most cases","Antibiotics alone are definitive treatment","Every patient needs urgent surgery for infection"], a:0,
+  e:"Obstruction comes first; bacteria secondarily infect stagnant bile. Antibiotics treat the infection but do not remove the obstructing stone. 中文：梗阻在先、感染在后；抗生素不能根治，需处理结石。"},
+
+ {t:"Cholecystitis", q:"How is Murphy's sign elicited?",
+  o:["Deep palpation under the right costal margin during inspiration — inspiration stops abruptly","Percussion of the costovertebral angle","Flexion of the hip against resistance","Palpation of the left upper quadrant during expiration"], a:0,
+  e:"The inflamed gallbladder is pushed down onto the examiner's hand during inspiration, causing sharp pain and inspiratory arrest. 中文：墨菲征＝吸气时右上腹触诊引起突然屏气/停止吸气。"},
+
+ {t:"Cholecystitis", q:"Pain from acute cholecystitis classically radiates to:",
+  o:["The right shoulder and scapula","The left shoulder and arm","The mid-back only","The groin and inner thigh"], a:0,
+  e:"Diaphragmatic irritation refers pain via the phrenic nerve (C3–C5) to the right shoulder and scapular region. 中文：胆囊炎疼痛放射到右肩和肩胛骨（膈神经 C3–C5）。"},
+
+ {t:"Cholecystitis", q:"Which finding is most typical of uncomplicated biliary colic rather than acute cholecystitis?",
+  o:["Pain that resolves spontaneously and no fever","Fever of 39°C","A positive Murphy's sign","Leukocytosis"], a:0,
+  e:"Biliary colic is a transient obstruction: postprandial RUQ pain lasting minutes to hours, settling without fever or peritoneal signs. 中文：胆绞痛是暂时性梗阻，痛会自行缓解、不发热。"},
+
+ {t:"Cholecystitis", q:"A patient with acute cholecystitis develops a high swinging fever with rigors and looks toxic. What does this suggest?",
+  o:["Progression to empyema or cholangitis","Resolution of the inflammation","A simple biliary colic","A urinary tract infection"], a:0,
+  e:"Swinging fever and rigors suggest pus under pressure (empyema) or infected obstructed bile ducts (cholangitis) — both need urgent review. 中文：高热伴寒战提示胆囊积脓或胆管炎，需紧急处理。"},
+
+ {t:"Gallstones", q:"Which is the most common type of gallstone overall?",
+  o:["Cholesterol stones","Black pigment stones","Brown pigment stones","Calcium carbonate stones"], a:0,
+  e:"Cholesterol stones are the commonest type, forming when bile is supersaturated with cholesterol. 中文：最常见的是胆固醇结石。"},
+
+ {t:"Gallstones", q:"Which patient has the highest risk of cholesterol gallstones?",
+  o:["A 42-year-old obese woman with two children who lost 10 kg rapidly","A 25-year-old man with haemolytic anaemia","A 60-year-old man with recurrent cholangitis","A 30-year-old woman with a BMI of 19"], a:0,
+  e:"The 4 Fs — female, forty, fat, fertile — plus rapid weight loss (which mobilises cholesterol into bile). Haemolysis causes pigment stones. 中文：4F（女性、40岁、肥胖、多产）加快减肥是高危；溶血则形成色素结石。"},
+
+ {t:"Gallstones", q:"Black pigment stones are most associated with:",
+  o:["Chronic haemolysis","Obesity and a high-cholesterol diet","Bile duct infection and parasites","Rapid weight loss"], a:0,
+  e:"Black pigment stones form from excess unconjugated bilirubin in chronic haemolysis (sickle cell, thalassaemia, spherocytosis). 中文：黑色素结石与慢性溶血（胆红素过多）有关。"},
+
+ {t:"Gallstones", q:"Charcot's triad consists of:",
+  o:["Fever, RUQ pain and jaundice","Fever, hypotension and confusion","Jaundice, pruritus and pale stools","Pain, vomiting and abdominal distension"], a:0,
+  e:"Charcot's triad = ascending cholangitis. Adding hypotension and altered mental state gives Reynolds' pentad, a septic emergency. 中文：Charcot三联征＝发热、右上腹痛、黄疸（胆管炎）。"},
+
+ {t:"Gallstones", q:"Reynolds' pentad adds which two features to Charcot's triad?",
+  o:["Hypotension and altered mental status","Ascites and pleural effusion","Grey Turner and Cullen signs","Dark urine and pale stools"], a:0,
+  e:"Reynolds' pentad = Charcot's triad + hypotension + confusion, indicating severe suppurative cholangitis needing urgent biliary drainage. 中文：Reynolds五联征再加低血压和意识改变，提示重症化脓性胆管炎。"},
+
+ {t:"Gallstones", q:"A large stone erodes into the small bowel and causes obstruction. This is called:",
+  o:["Gallstone ileus","Mirizzi syndrome","Choledocholithiasis","Empyema of the gallbladder"], a:0,
+  e:"Gallstone ileus — usually the stone impacts at the terminal ileum. 中文：胆石性肠梗阻（结石穿入肠腔造成梗阻）。"},
+
+ {t:"Labs & imaging", q:"Which laboratory pattern suggests common bile duct obstruction by a stone?",
+  o:["Raised bilirubin and alkaline phosphatase, with dark urine and pale stools","Raised lipase with a normal bilirubin","Low bilirubin with a normal ALP","Raised amylase with normal liver tests"], a:0,
+  e:"Cholestasis raises conjugated bilirubin and ALP/GGT; bilirubin in urine turns it dark and blocks stercobilin, making stools pale. 中文：胆道梗阻→胆红素和ALP升高、尿深、大便变浅。"},
+
+ {t:"Treatment", q:"What is the definitive treatment for symptomatic gallstones?",
+  o:["Laparoscopic cholecystectomy","Long-term ursodeoxycholic acid","ERCP alone","Extracorporeal lithotripsy"], a:0,
+  e:"Removing the gallbladder removes the stone factory. Laparoscopic cholecystectomy is the gold standard. 中文：有症状胆结石的根治方法是腹腔镜胆囊切除。"},
+
+ {t:"Treatment", q:"Oral dissolution therapy with UDCA or CDCA works best for:",
+  o:["Small, non-calcified cholesterol stones in a functioning gallbladder","Any stone in an acutely inflamed gallbladder","Pigment stones in haemolytic disease","Stones impacted in the common bile duct"], a:0,
+  e:"Bile acids only dissolve cholesterol; the stone must be small, non-calcified and the gallbladder must still concentrate bile. Treatment takes months and stones recur. 中文：溶石药只对小而透亮的胆固醇结石、胆囊功能尚可者有效。"},
+
+ {t:"Treatment", q:"Which supportive measure belongs in the acute management of cholecystitis?",
+  o:["IV fluids, analgesia and antibiotics as prescribed","Encouraging a fatty meal to stimulate bile flow","Immediate discharge with oral analgesia","Fluid restriction until the pain settles"], a:0,
+  e:"Supportive care is NPO/IV fluids, NG suction if vomiting, NSAIDs or antispasmodics, and antibiotics when infection is present. 中文：急性期支持治疗＝禁食/补液、止痛、必要时抗生素。"},
+
+ {t:"Treatment", q:"Percutaneous cholecystostomy is most appropriate for:",
+  o:["A frail elderly patient with acute cholecystitis who is unfit for surgery","A fit 30-year-old with biliary colic","A patient with a CBD stone and cholangitis","A patient with chronic cholecystitis and fat intolerance"], a:0,
+  e:"A cholecystostomy drains the gallbladder through the skin — a temporising measure for high-risk patients, not a definitive cure. 中文：胆囊造口引流用于不能耐受手术的高危病人，是过渡治疗。"},
+
+ {t:"Treatment", q:"ERCP is used in gallstone disease mainly to:",
+  o:["Remove stones from the common bile duct and relieve obstruction","Dissolve stones inside the gallbladder","Drain the gallbladder through the abdominal wall","Measure gallbladder wall thickness"], a:0,
+  e:"ERCP combines endoscopy and fluoroscopy: sphincterotomy, stone extraction, stenting and drainage of cholangitis. 中文：ERCP主要用于取出胆总管结石、解除梗阻。"},
+
+ {t:"Post-op", q:"Which complication is most specifically associated with laparoscopic cholecystectomy?",
+  o:["Bile duct injury","Acute appendicitis","Nephrolithiasis","Peptic ulcer perforation"], a:0,
+  e:"Bile duct injury is the signature complication — from misidentification of anatomy. It can present as a bile leak or a stricture. 中文：腹腔镜胆囊切除最特异的并发症是胆管损伤。"},
+
+ {t:"Post-op", q:"A patient has persistent RUQ pain, fever and jaundice three days after laparoscopic cholecystectomy. What does this suggest?",
+  o:["Bile duct injury or bile leak","Normal post-operative gas pain","Atelectasis","Urinary retention"], a:0,
+  e:"The combination of pain, fever and jaundice after cholecystectomy points to a bile duct injury, leak or retained stone — report and investigate. 中文：术后持续右上腹痛＋发热＋黄疸，要怀疑胆管损伤或胆漏。"},
+
+ {t:"Post-op", q:"Why is early ambulation encouraged after cholecystectomy?",
+  o:["To prevent thromboembolism, facilitate voiding and stimulate peristalsis","To increase wound drainage","To reduce the need for antibiotics","To prevent recurrence of gallstones"], a:0,
+  e:"The lecture gives three reasons: prevent thromboembolism, facilitate voiding, stimulate peristalsis. 中文：早期下床三大理由：防血栓、助排尿、促进肠蠕动。"},
+
+ {t:"Post-op", q:"After laparoscopic cholecystectomy, usual activities can normally be resumed within:",
+  o:["5–7 days","24 hours","4–6 weeks","3 months"], a:0,
+  e:"Laparoscopic recovery is about 5–7 days; open surgery takes 4–6 weeks. 中文：腹腔镜术后5–7天恢复日常活动；开腹需4–6周。"},
+
+ {t:"Post-op", q:"After open cholecystectomy, usual activities can normally be resumed within:",
+  o:["4–6 weeks","5–7 days","2 weeks","6 months"], a:0,
+  e:"Open cholecystectomy is a larger incision — allow 4–6 weeks, with heavy lifting and driving per surgeon's protocol. 中文：开腹胆囊切除术后4–6周恢复日常活动。"},
+
+ {t:"Post-op", q:"Which T-tube finding should be reported?",
+  o:["Sudden decrease or absence of bile drainage with RUQ pain and jaundice","Serous drainage from the wound","Mild incisional pain on movement","Bile output of 400 mL in the first 24 hours"], a:0,
+  e:"The lecture specifically says to report a decrease in drainage — it may signal obstruction or displacement. 400 mL/day is within the expected 300–500 mL. 中文：T管引流量突然减少/消失要报告（可能堵塞或脱位）。"},
+
+ {t:"Post-op", q:"How should the T-tube drainage bag be positioned?",
+  o:["Below the level of the incision, draining by gravity","At chest level","Above the incision to promote flow","Clamped continuously"], a:0,
+  e:"Gravity drainage with the bag below the incision prevents backflow of bile and infection. 中文：T管引流袋要低于切口，靠重力引流，防止逆流感染。"},
+
+ {t:"Post-op", q:"Which action helps prevent pulmonary infection after cholecystectomy?",
+  o:["Incentive spirometer, coughing and deep breathing, plus ambulation","Strict bed rest for 48 hours","Routine antibiotics for two weeks","Fluid restriction"], a:0,
+  e:"Lung expansion and mobility prevent atelectasis and pneumonia — a core post-operative nursing measure. 中文：诱发性肺量计、咳嗽深呼吸、早下床可预防肺不张和肺部感染。"},
+
+ {t:"Post-op", q:"Splinting the incision when moving or coughing is used to:",
+  o:["Reduce pain and protect the wound","Prevent bile duct injury","Increase wound drainage","Speed up anaesthetic recovery"], a:0,
+  e:"Splinting supports the wound, reduces pain and helps the patient cough effectively. 中文：按压伤口（splinting）可减轻疼痛、保护切口。"},
+
+ {t:"Pancreatitis", q:"The two most common causes of acute pancreatitis in adults are:",
+  o:["Gallstones and alcohol","Trauma and mumps","Hypercalcaemia and steroids","ERCP and scorpion stings"], a:0,
+  e:"Gallstones and alcohol account for about 80% of adult cases. 中文：成人急性胰腺炎最常见病因＝胆结石和酒精（约80%）。"},
+
+ {t:"Pancreatitis", q:"Acute pancreatitis is thought to begin with:",
+  o:["Premature activation of pancreatic enzymes causing autodigestion","Primary bacterial infection of the pancreas","Atherosclerotic occlusion of the pancreatic artery","Excess insulin secretion"], a:0,
+  e:"Trypsinogen is activated inside the gland; trypsin then activates lipase, elastase and phospholipase, digesting pancreatic tissue. 中文：胰酶在腺体内提前激活→自我消化。"},
+
+ {t:"Pancreatitis", q:"The characteristic pain of acute pancreatitis is:",
+  o:["Steady, boring upper abdominal pain radiating through to the back","Colicky RUQ pain radiating to the right shoulder","Tearing chest pain radiating between the scapulae","Left iliac fossa pain relieved by defecation"], a:0,
+  e:"Retroperitoneal inflammation produces a constant boring epigastric pain that bores straight through to the back. 中文：胰腺炎疼痛为持续性上腹剧痛，向背部放射。"},
+
+ {t:"Pancreatitis", q:"Grey Turner's sign is:",
+  o:["Ecchymosis of the flanks","Ecchymosis around the umbilicus","Yellowing of the sclera","Erythema of the abdominal wall"], a:0,
+  e:"Grey Turner = flank bruising from retroperitoneal haemorrhagic exudate. 中文：Grey Turner征＝腰部/腹侧瘀斑。"},
+
+ {t:"Pancreatitis", q:"Cullen's sign is:",
+  o:["Periumbilical ecchymosis","Flank ecchymosis","Rebound tenderness in the right iliac fossa","Absent bowel sounds"], a:0,
+  e:"Cullen's sign = bruising around the umbilicus, from blood tracking along the falciform ligament. 中文：Cullen征＝脐周瘀斑。"},
+
+ {t:"Pancreatitis", q:"What do Grey Turner's and Cullen's signs indicate in pancreatitis?",
+  o:["Retroperitoneal haemorrhagic exudate — a poor prognostic sign","Resolution of the inflammation","Perforation of the gallbladder","Acute renal failure"], a:0,
+  e:"Both reflect extravasation of haemorrhagic exudate; they are late signs associated with severe disease. 中文：两者提示腹膜后出血性渗出，是重症和预后不良的晚期体征。"},
+
+ {t:"Pancreatitis", q:"Which laboratory test is most specific for acute pancreatitis?",
+  o:["Serum lipase","Serum amylase","C-reactive protein","Alkaline phosphatase"], a:0,
+  e:"Lipase is pancreatic-specific, rises within 4–8 hours and stays elevated 8–14 days. 中文：脂肪酶（lipase）对胰腺炎最特异。"},
+
+ {t:"Pancreatitis", q:"Why is serum amylase less reliable than lipase?",
+  o:["It also rises in mumps, renal failure and bowel ischaemia, and normalises sooner","It only rises in chronic pancreatitis","It requires a fasting sample","It falls before symptoms begin"], a:0,
+  e:"Amylase comes from salivary glands and gut too; it peaks early and normalises within 3–5 days, so late presenters can have a normal level. 中文：淀粉酶来源广、下降快，特异性不如脂肪酶。"},
+
+ {t:"Pancreatitis", q:"Hypocalcaemia in acute pancreatitis is mainly due to:",
+  o:["Fat necrosis and saponification binding calcium","Increased renal excretion of calcium","Excess parathyroid hormone","Hyperalbuminaemia"], a:0,
+  e:"Pancreatic lipase digests fat; the fatty acids bind calcium (saponification), lowering serum calcium. Watch for Chvostek's and Trousseau's signs. 中文：脂肪坏死皂化结合钙→低钙血症。"},
+
+ {t:"Pancreatitis", q:"A patient with acute pancreatitis has HR 126, BP 96/60 sitting and 118/74 lying. What explains this?",
+  o:["Third-spacing of fluid and systemic inflammation","Primary left ventricular failure","Beta-blocker toxicity","Syndrome of inappropriate ADH secretion"], a:0,
+  e:"Capillary leak sequesters fluid in the retroperitoneum and gut, causing intravascular depletion and postural hypotension. 中文：液体第三间隙丢失→低血容量、体位性低血压。"},
+
+ {t:"Treatment", q:"According to the lecture, initial fluid resuscitation in acute pancreatitis is:",
+  o:["Lactated Ringer's 250–500 mL/hour for the first 12–24 hours unless contraindicated","Normal saline 100 mL/hour for 48 hours","A 1 L bolus of 5% dextrose","Fluid restriction until the lipase normalises"], a:0,
+  e:"Early goal-directed, aggressive crystalloid — ideally LR, 250–500 mL/h for 12–24 h, unless cardiac or renal disease limits it. 中文：早期积极补液，首选乳酸林格液 250–500 mL/h，持续12–24小时。"},
+
+ {t:"Treatment", q:"Antibiotics in acute pancreatitis are indicated:",
+  o:["When infection of the pancreas or surrounding tissue is present","Routinely for every patient","Only when lipase is more than three times normal","Only before ERCP"], a:0,
+  e:"Prophylactic antibiotics do not improve outcomes; treat established infection (infected necrosis, cholangitis). 中文：抗生素只用于已存在的感染，不做常规预防。"},
+
+ {t:"Treatment", q:"Which analgesic approach is recommended in the lecture?",
+  o:["Parenteral opioids such as hydromorphone or fentanyl","Oral paracetamol only","No analgesia to avoid masking signs","Intramuscular pethidine as first choice"], a:0,
+  e:"Parenteral opioids (hydromorphone or fentanyl) are recommended, with reassessment of pain and sedation. 中文：推荐肠外阿片类（氢吗啡酮/芬太尼）止痛。"},
+
+ {t:"Treatment", q:"Nutritional support in acute pancreatitis should be:",
+  o:["Early enteral nutrition, then a low-fat, low-residue soft diet","Nil by mouth for two weeks then TPN","An immediate full-fat diet","IV glucose only for seven days"], a:0,
+  e:"Early enteral feeding maintains gut integrity and reduces infectious complications; oral intake starts low-fat and low-residue. 中文：尽早肠内营养，之后低脂低渣软食。"},
+
+ {t:"Pancreatitis", q:"Which is a local complication of acute pancreatitis?",
+  o:["Pancreatic pseudocyst","Acute cholecystitis","Acute appendicitis","Diverticulitis"], a:0,
+  e:"Local complications include acute fluid collections, pseudocyst, walled-off necrosis and abscess. 中文：胰腺假性囊肿是急性胰腺炎的局部并发症。"},
+
+ {t:"Treatment", q:"Which patient with gallstone pancreatitis needs urgent ERCP?",
+  o:["A patient with cholangitis and a dilated common bile duct","A patient with mild pain and normal liver tests","A patient with chronic pancreatitis and steatorrhoea","A patient with a pseudocyst at six weeks"], a:0,
+  e:"Urgent ERCP is for cholangitis or persistent biliary obstruction; it is not routine in mild gallstone pancreatitis. 中文：合并胆管炎或持续梗阻时才需急诊ERCP。"},
+
+ {t:"Pancreatitis", q:"Which set of findings is most consistent with acute pancreatitis?",
+  o:["Epigastric pain radiating to the back, vomiting and a raised lipase","RUQ pain radiating to the shoulder, Murphy's sign and a normal lipase","Periumbilical colic, diarrhoea and a low CRP","Flank pain, haematuria and a raised ALP"], a:0,
+  e:"Back-radiating epigastric pain plus vomiting and raised lipase is the classic triad. 中文：上腹痛向背放射＋呕吐＋脂肪酶升高＝典型胰腺炎。"},
+
+ {t:"Pancreatitis", q:"Which finding suggests severe acute pancreatitis?",
+  o:["Hypotension, hypoxaemia and oliguria","Pain relieved by sitting forward","Mild epigastric tenderness only","A lipase level four times normal"], a:0,
+  e:"Shock, respiratory failure and renal impairment indicate organ dysfunction — severe pancreatitis. Enzyme level alone does not grade severity. 中文：低血压、低氧、少尿提示重症（器官功能不全）。"},
+
+ {t:"Pancreatitis", q:"Which is NOT a typical feature of acute pancreatitis?",
+  o:["Bradycardia at 48 beats per minute","Tachycardia of 100–140 beats per minute","Shallow rapid respirations","Postural hypotension"], a:0,
+  e:"Patients are tachycardic from pain, hypovolaemia and SIRS. Bradycardia is not typical. 中文：胰腺炎通常心动过速，而不是心动过缓。"},
+
+ {t:"Pancreatitis", q:"What is the nursing priority in the first 24 hours of acute pancreatitis?",
+  o:["Pain control, IV fluid resuscitation and monitoring for shock or respiratory failure","Immediate oral feeding to stimulate the gut","Routine antibiotics and steroids","Aggressive mobilisation to prevent clots"], a:0,
+  e:"The early threats are hypovolaemic shock and respiratory failure; analgesia and fluid resuscitation come first, with close monitoring. 中文：最初24小时重点是止痛、补液、监测休克和呼吸衰竭。"}
+];
+
+const CARDS = [
+ ["Acute cholecystitis","Acute inflammation of the gallbladder, most commonly caused by gallstone obstruction of the cystic duct. 急性胆囊炎：多由结石梗阻引起。"],
+ ["Acalculous cholecystitis","Gallbladder inflammation without stones — after major surgery, severe trauma, burns, sepsis or TPN. 无结石性胆囊炎。"],
+ ["Empyema of the gallbladder","Purulent effusion — the gallbladder fills with pus, a complication of secondary infection. 胆囊积脓。"],
+ ["Murphy's sign","Inspiratory arrest during deep palpation under the right costal margin — the classic sign of acute cholecystitis. 墨菲征。"],
+ ["Biliary colic","Transient postprandial RUQ pain from temporary stone obstruction; settles, no fever. 胆绞痛。"],
+ ["Charcot's triad","Fever + RUQ pain + jaundice — ascending cholangitis. Charcot三联征。"],
+ ["Reynolds' pentad","Charcot's triad + hypotension + altered mental status — severe suppurative cholangitis. Reynolds五联征。"],
+ ["Grey Turner's sign","Flank ecchymosis from retroperitoneal haemorrhage in severe pancreatitis. 腰部瘀斑。"],
+ ["Cullen's sign","Periumbilical ecchymosis from retroperitoneal haemorrhage. 脐周瘀斑。"],
+ ["Autodigestion","Premature activation of pancreatic enzymes inside the gland, digesting pancreatic tissue. 胰酶自我消化。"],
+ ["Lipase","Pancreatic enzyme; more specific than amylase, rises 4–8 h, stays elevated 8–14 days. 脂肪酶。"],
+ ["Amylase","Pancreatic/salivary enzyme; rises early but is less specific and normalises in 3–5 days. 淀粉酶。"],
+ ["Cholecystostomy","Percutaneous drain into the gallbladder — a temporising measure for patients unfit for surgery. 胆囊造口术。"],
+ ["ERCP","Endoscopic retrograde cholangiopancreatography — removes CBD stones, stents and drains cholangitis. 内镜逆行胰胆管造影。"],
+ ["UDCA / CDCA","Bile acids that dissolve small, non-calcified cholesterol stones in a functioning gallbladder. 溶石药物。"],
+ ["T-tube","Drain placed in the common bile duct after exploration; gravity drainage, 300–500 mL/day initially. T管。"],
+ ["Third-spacing","Fluid shifts out of the intravascular space into tissues — causes hypovolaemia and postural hypotension in pancreatitis. 液体第三间隙丢失。"],
+ ["Saponification","Fat necrosis binds calcium, causing hypocalcaemia in pancreatitis. 脂肪皂化结合钙。"],
+ ["Ranson / APACHE II / BISAP","Scoring systems used to grade the severity of acute pancreatitis. 胰腺炎严重度评分。"],
+ ["Pseudocyst","A fluid collection with a fibrous wall that develops weeks after pancreatitis. 胰腺假性囊肿。"],
+ ["Gallstone ileus","A large stone erodes into the bowel and obstructs it, usually at the terminal ileum. 胆石性肠梗阻。"],
+ ["Choledocholithiasis","A stone in the common bile duct — causes obstructive jaundice and cholangitis. 胆总管结石。"],
+ ["Lactated Ringer's","Balanced crystalloid preferred for early fluid resuscitation in pancreatitis, 250–500 mL/h. 乳酸林格液。"],
+ ["Early enteral nutrition","Feeding within 24–48 h in pancreatitis — maintains gut integrity, reduces infection. 早期肠内营养。"]
+];
+
+/* ============================================================
+   STORAGE
+   ============================================================ */
+const LS = "gbp_nurs2325_v1";
+function loadStore(){
+  try{
+    const s = JSON.parse(localStorage.getItem(LS));
+    if(s && typeof s === "object") return Object.assign({wrong:[],topic:{},runs:0,best:0}, s);
+  }catch(e){}
+  return {wrong:[],topic:{},runs:0,best:0};
+}
+let store = loadStore();
+function saveStore(){ try{ localStorage.setItem(LS, JSON.stringify(store)); }catch(e){} }
+
+/* ============================================================
+   TABS
+   ============================================================ */
+const panels = {notes:document.getElementById("notes"), cheat:document.getElementById("cheat"), quiz:document.getElementById("quiz"), cards:document.getElementById("cards")};
+const tabbtns = Array.from(document.querySelectorAll(".tabbtn"));
+function showTab(name){
+  Object.keys(panels).forEach(k=>{ panels[k].classList.toggle("active", k===name); });
+  tabbtns.forEach(b=>b.setAttribute("aria-selected", String(b.dataset.tab===name)));
+  if(history.replaceState) history.replaceState(null,"","#"+name);
+  window.scrollTo({top:0, behavior:"instant" in window ? "instant" : "auto"});
+}
+document.addEventListener("click", e=>{
+  const el = e.target.closest("[data-tab]");
+  if(!el) return;
+  const target = el.dataset.tab;
+  if(!panels[target]) return;
+  showTab(target);
+  if(el.dataset.start) startQuiz(el.dataset.start);
+});
+
+/* ============================================================
+   QUIZ ENGINE
+   ============================================================ */
+const homeEl = document.getElementById("quizHome");
+const playEl = document.getElementById("quizPlay");
+const doneEl = document.getElementById("quizDone");
+const optWrap = document.getElementById("qOpts");
+const nextBtn = document.getElementById("qNext");
+const fbEl = document.getElementById("qFb");
+let Q = null;
+
+function shuffle(a){ const r=a.slice(); for(let i=r.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [r[i],r[j]]=[r[j],r[i]]; } return r; }
+
+function renderStats(){
+  const el = document.getElementById("statsBar");
+  const wrongN = store.wrong.length;
+  let acc = "—";
+  if(store.topic){
+    let c=0,t=0; Object.values(store.topic).forEach(v=>{ c+=v.c; t+=v.t; });
+    if(t>=5) acc = Math.round(c/t*100)+"%";
+  }
+  el.innerHTML = "<div><b>"+(store.runs||0)+"</b><br>runs completed</div>"+
+                 "<div><b>"+(store.best?store.best+"%":"—")+"</b><br>best first-pass score</div>"+
+                 "<div><b>"+wrongN+"</b><br>in mistake bank</div>"+
+                 "<div><b>"+acc+"</b><br>overall accuracy</div>";
+  const mm = document.getElementById("mistakeMode");
+  if(mm) mm.disabled = wrongN===0;
+}
+
+function pickWeak(n){
+  const topics = {};
+  QUESTIONS.forEach((q,i)=>{ if(!topics[q.t]) topics[q.t]=[]; topics[q.t].push(i); });
+  const scored = Object.keys(topics).map(t=>{
+    const s = (store.topic&&store.topic[t])||{c:0,t:0};
+    return {t, ratio: s.t? s.c/s.t : 0.5, list: topics[t]};
+  }).sort((a,b)=>a.ratio-b.ratio);
+  const out=[];
+  for(const s of scored){
+    for(const i of shuffle(s.list)){
+      if(out.length>=n) break;
+      if(!out.includes(i)) out.push(i);
+    }
+    if(out.length>=n) break;
+  }
+  return out;
+}
+
+function startQuiz(mode){
+  let ids;
+  if(mode==="quick") ids = shuffle(QUESTIONS.map((_,i)=>i)).slice(0,15);
+  else if(mode==="mistakes") ids = shuffle(store.wrong.slice());
+  else if(mode==="weak") ids = shuffle(pickWeak(15));
+  else ids = shuffle(QUESTIONS.map((_,i)=>i));
+
+  if(!ids.length){
+    renderStats();
+    document.getElementById("statsBar").innerHTML = "<div><b>0</b><br>questions</div><div>No mistakes saved yet — complete a full run first.</div>";
+    return;
+  }
+
+  Q = { queue: ids, idx:0, answered:false, order:[], chosen:null,
+        firstCorrect:0, seen:new Set(), requeued:new Set(), wrongRun:new Set(),
+        runTopic:{}, answeredCount:0 };
+  homeEl.hidden = true; doneEl.hidden = true; playEl.hidden = false;
+  renderQuestion();
+  playEl.scrollIntoView({block:"start"});
+}
+
+function renderQuestion(){
+  const id = Q.queue[Q.idx];
+  const q = QUESTIONS[id];
+  Q.answered = false; Q.chosen = null;
+  document.getElementById("qCounter").textContent = "Question "+(Q.idx+1)+" of "+Q.queue.length;
+  document.getElementById("qTopic").textContent = q.t;
+  document.getElementById("qScore").textContent = Q.firstCorrect+" correct";
+  document.getElementById("qNum").textContent = "Q"+(Q.idx+1);
+  document.getElementById("qText").textContent = q.q;
+  document.getElementById("qBar").style.width = Math.round(Q.answeredCount/Math.max(1,Q.queue.length)*100)+"%";
+  fbEl.className = "fb"; fbEl.innerHTML = "";
+  nextBtn.hidden = true;
+  nextBtn.textContent = (Q.idx === Q.queue.length-1) ? "See results →" : "Next →";
+
+  Q.order = shuffle(q.o.map((_,i)=>i));
+  optWrap.innerHTML = "";
+  Q.order.forEach((orig, pos)=>{
+    const b = document.createElement("button");
+    b.className = "opt";
+    b.type = "button";
+    b.innerHTML = '<span class="k">'+(pos+1)+'</span><span>'+q.o[orig]+'</span>';
+    b.addEventListener("click", ()=>choose(orig, pos));
+    optWrap.appendChild(b);
+  });
+}
+
+function choose(orig, pos){
+  if(!Q || Q.answered) return;
+  Q.answered = true; Q.chosen = orig; Q.answeredCount++;
+  const id = Q.queue[Q.idx];
+  const q = QUESTIONS[id];
+  const correct = orig === q.a;
+  const btns = Array.from(optWrap.children);
+
+  btns.forEach((b, i)=>{
+    b.disabled = true;
+    const o = Q.order[i];
+    if(o === q.a) b.classList.add("correct");
+    if(i === pos && !correct) b.classList.add("wrong");
+  });
+  Q.order.forEach((o,i)=>{ if(o===q.a && i!==pos) btns[i].classList.add("correct"); });
+
+  const first = !Q.seen.has(id);
+  if(first){
+    Q.seen.add(id);
+    if(!Q.runTopic[q.t]) Q.runTopic[q.t] = {c:0,t:0};
+    Q.runTopic[q.t].t++;
+    if(!store.topic) store.topic = {};
+    if(!store.topic[q.t]) store.topic[q.t] = {c:0,t:0};
+    store.topic[q.t].t++;
+    if(correct){ Q.firstCorrect++; Q.runTopic[q.t].c++; store.topic[q.t].c++; }
+  }
+
+  if(correct){
+    const wi = store.wrong.indexOf(id);
+    if(wi>=0) store.wrong.splice(wi,1);
+    fbEl.className = "fb ok show";
+    fbEl.innerHTML = '<span class="verdict">Correct</span>'+q.e;
+  }else{
+    Q.wrongRun.add(id);
+    if(!store.wrong.includes(id)) store.wrong.push(id);
+    fbEl.className = "fb no show";
+    fbEl.innerHTML = '<span class="verdict">Not quite</span>'+q.e;
+    if(!Q.requeued.has(id)){
+      Q.requeued.add(id);
+      Q.queue.push(id);
+      fbEl.innerHTML += '<p style="margin:8px 0 0;font-size:.82rem;color:#7a4a3f">↻ This question will come back before the end of the run.</p>';
+    }
+  }
+  document.getElementById("qScore").textContent = Q.firstCorrect+" correct";
+  document.getElementById("qBar").style.width = Math.round(Q.answeredCount/Math.max(1,Q.queue.length)*100)+"%";
+  nextBtn.hidden = false;
+  saveStore();
+}
+
+function nextQuestion(){
+  if(!Q || !Q.answered) return;
+  Q.idx++;
+  if(Q.idx >= Q.queue.length){ finishQuiz(); return; }
+  renderQuestion();
+}
+
+function finishQuiz(){
+  const unique = Q.seen.size;
+  const pc = unique ? Math.round(Q.firstCorrect/unique*100) : 0;
+  store.runs = (store.runs||0)+1;
+  store.best = Math.max(store.best||0, pc);
+  saveStore();
+
+  let verdict = "Needs another pass";
+  if(pc>=90) verdict = "Exam ready — keep it warm";
+  else if(pc>=75) verdict = "Solid — clean up the misses";
+  else if(pc>=60) verdict = "Getting there — review the notes";
+
+  let brk = "";
+  Object.keys(Q.runTopic).forEach(t=>{
+    const v = Q.runTopic[t];
+    brk += "<div><span>"+t+"</span><b>"+v.c+"/"+v.t+"</b></div>";
+  });
+
+  let miss = "";
+  const missed = Array.from(Q.wrongRun);
+  if(missed.length){
+    miss = '<div class="misslist"><h3>Concepts to revisit ('+missed.length+')</h3><ol>'+
+      missed.map(id=>'<li><b>'+QUESTIONS[id].t+':</b> '+QUESTIONS[id].q+'</li>').join("")+
+      '</ol></div>';
+  }else{
+    miss = '<p style="margin-top:18px;color:#2f8a63;font-weight:600">No misses — every question right first time. 🎉</p>';
+  }
+
+  doneEl.innerHTML = '<div class="result">'+
+    '<div class="ring" style="--p:'+pc+'"><div class="in"><div><b>'+pc+'%</b><small>'+Q.firstCorrect+' / '+unique+' first try</small></div></div></div>'+
+    '<h2>'+verdict+'</h2>'+
+    '<p class="verdict">'+unique+' unique questions · '+Q.queue.length+' cards served · wrong answers re-asked automatically</p>'+
+    '<div class="brk">'+brk+'</div>'+
+    miss+
+    '<div class="cta">'+
+      '<button class="btn btn-primary" onclick="startQuiz(\'mistakes\')">Retry my mistakes ('+store.wrong.length+')</button>'+
+      '<button class="btn" style="background:#efe7d7;border:1px solid var(--line-2);color:#132622" onclick="startQuiz(\'mix\')">New full mix</button>'+
+      '<button class="btn" style="background:transparent;border:1px solid var(--line-2);color:#132622" onclick="quizHome()">Back</button>'+
+    '</div></div>';
+  playEl.hidden = true; doneEl.hidden = false;
+  doneEl.scrollIntoView({block:"start"});
+  renderStats();
+}
+
+function quizHome(){
+  playEl.hidden = true; doneEl.hidden = true; homeEl.hidden = false;
+  renderStats();
+}
+
+nextBtn.addEventListener("click", nextQuestion);
+document.querySelectorAll(".mode").forEach(b=>{
+  b.addEventListener("click", ()=>{ if(!b.disabled) startQuiz(b.dataset.mode); });
+});
+document.addEventListener("keydown", e=>{
+  if(!panels.quiz.classList.contains("active") || playEl.hidden || !Q) return;
+  if(["1","2","3","4"].includes(e.key) && !Q.answered){
+    const i = Number(e.key)-1;
+    const btn = optWrap.children[i];
+    if(btn) btn.click();
+  }else if(e.key==="Enter" && Q.answered){
+    e.preventDefault(); nextQuestion();
+  }
+});
+
+/* ============================================================
+   FLASHCARDS
+   ============================================================ */
+let fcOrder = shuffle(CARDS.map((_,i)=>i));
+let fcPos = 0;
+const fcEl = document.getElementById("fc");
+function renderCard(){
+  const card = CARDS[fcOrder[fcPos]];
+  document.getElementById("fcFront").textContent = card[0];
+  document.getElementById("fcBack").textContent = card[1];
+  document.getElementById("fcCount").textContent = (fcPos+1)+" / "+CARDS.length;
+  fcEl.classList.remove("flipped");
+}
+fcEl.addEventListener("click", ()=>fcEl.classList.toggle("flipped"));
+fcEl.addEventListener("keydown", e=>{ if(e.key===" "||e.key==="Enter"){ e.preventDefault(); fcEl.classList.toggle("flipped"); }});
+document.getElementById("fcNext").addEventListener("click", ()=>{ fcPos=(fcPos+1)%CARDS.length; renderCard(); });
+document.getElementById("fcPrev").addEventListener("click", ()=>{ fcPos=(fcPos-1+CARDS.length)%CARDS.length; renderCard(); });
+document.getElementById("fcShuffle").addEventListener("click", ()=>{ fcOrder = shuffle(CARDS.map((_,i)=>i)); fcPos=0; renderCard(); });
+
+/* ============================================================
+   INIT
+   ============================================================ */
+renderStats();
+renderCard();
+if(location.hash === "#quiz" || location.hash === "#cheat" || location.hash === "#cards" || location.hash === "#notes"){
+  showTab(location.hash.slice(1));
+}
+</script>
+</body>
+</html>
